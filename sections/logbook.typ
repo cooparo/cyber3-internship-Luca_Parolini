@@ -10,7 +10,14 @@
 
 = Logbook
 
+The weekly entries below were drafted with AI assistance from the author's logged activity #cite(<ai_claude_logbook>).
+
 // Add one entry per week: (week number, (objective bullets), (progress bullets)).
 #logbook-table(entries: (
-  (1, ("TODO: objectives for week 1",), ("TODO: progress for week 1",)),
+  (1, ("Onboarding and platform familiarization",), ("Completed onboarding and became familiar with the SecuraTrack platform.",)),
+  (2, ("Continue onboarding and platform familiarization",), ("Gained working familiarity with the SecuraTrack platform.", "Weekly meeting with SecuraTrack (Tuesday).")),
+  (3, ("Review the CIS Controls framework ahead of the gap analysis",), ("Read the CIS Controls framework and built familiarity with it.", "Weekly meeting with SecuraTrack (Tuesday).")),
+  (4, ("Populate the CIS Controls v8.1 mapping in the Cross-Framework Gap Analysis",), ("Mapped the SecuraTrack domain taxonomy against CIS Controls v8.1 in the gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
+  (5, ("Populate the EU AI Act mapping in the AI Framework Gap Analysis",), ("Mapped the SecuraTrack AI control taxonomy against the EU AI Act in the AI-framework gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
+  (6, ("Populate the NIST AI RMF mapping in the AI Framework Gap Analysis",), ("Mapped the SecuraTrack AI control taxonomy against the NIST AI RMF in the AI-framework gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
 ))
