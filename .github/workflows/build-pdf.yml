@@ -33,7 +33,7 @@ jobs:
         uses: typst-community/setup-typst@v5
 
       - name: Compile report
-        run: typst compile main.typ main.pdf
+        run: typst compile main.typ Luca_Parolini_${{ env.VERSION }}.pdf
 
       - name: Publish latest release
         uses: softprops/action-gh-release@v3
@@ -41,4 +41,4 @@ jobs:
           tag_name: latest
           name: Latest report build (v${{ env.VERSION }})
           body: Compiled from commit ${{ github.sha }} (version ${{ env.VERSION }}).
-          files: main.pdf
+          files: Luca_Parolini_${{ env.VERSION }}.pdf
