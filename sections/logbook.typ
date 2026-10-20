@@ -20,4 +20,5 @@ The weekly entries below were drafted with AI assistance from the author's logge
   (4, ("Populate the CIS Controls v8.1 mapping in the Cross-Framework Gap Analysis",), ("Mapped the SecuraTrack domain taxonomy against CIS Controls v8.1 in the gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
   (5, ("Populate the EU AI Act mapping in the AI Framework Gap Analysis",), ("Mapped the SecuraTrack AI control taxonomy against the EU AI Act in the AI-framework gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
   (6, ("Populate the NIST AI RMF mapping in the AI Framework Gap Analysis",), ("Mapped the SecuraTrack AI control taxonomy against the NIST AI RMF in the AI-framework gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
+  (7, ("Populate the NIST CSF 2.0 mapping in the Cross-Framework Gap Analysis",), ("Mapped the SecuraTrack domain taxonomy against NIST CSF 2.0 in the gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
 ))
