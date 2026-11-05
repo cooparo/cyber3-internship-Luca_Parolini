@@ -50,3 +50,5 @@ Several things are outside the scope of the report. The analysis is a mapping ex
 == Report Structure <sec:structure>
 
 @chap:background introduces the governance, risk and compliance concepts used in the report, the different types of framework, and a short profile of each framework in scope. @chap:sota reviews existing crosswalks and harmonization efforts and identifies the gap this project addresses. @chap:methodology describes the domain-first approach, the coverage scale, the gap types and the confidence levels, and how the mappings were produced and reviewed. @chap:results presents the findings for each framework and the comparison across them, for both the security and the AI frameworks. @chap:discussion interprets the results, discusses their implications for the platform and the threats to their validity, and outlines future work. @chap:reflection is the reflective part of the report. @chap:conclusion answers the research questions. The full mapping tables are in the appendices, followed by the weekly logbook.
+
+This chapter was drafted with AI assistance #cite(<ai_claude_introduction>).
