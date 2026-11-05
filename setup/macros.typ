@@ -141,3 +141,12 @@
       .flatten()
   )
 }
+
+// Marker for missing content, sources or confirmations. Hidden in the
+// PDF by default; set show-todos to true to make them visible (red,
+// bold) while reviewing. The markers stay in the source either way, so
+// `grep -rn "#todo" sections` lists what remains.
+#let show-todos = false
+#let todo(body) = if show-todos {
+  text(fill: red, weight: "bold")[[TODO: #body]]
+}

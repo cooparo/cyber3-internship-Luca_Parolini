@@ -40,12 +40,12 @@
 #set heading(numbering: "1.1")
 
 #include "sections/introduction.typ"
-#include "sections/project_description.typ"
 #include "sections/background.typ"
+#include "sections/state_of_the_art.typ"
 #include "sections/methodology.typ"
-#include "sections/design_implementation.typ"
 #include "sections/results.typ"
 #include "sections/discussion.typ"
+#include "sections/reflection.typ"
 #include "sections/conclusion.typ"
 
 // ----- Bibliography -----

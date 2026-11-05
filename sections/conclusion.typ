@@ -1,5 +1,5 @@
 // Equivalent to sections/conclusion.tex.
 
-= Conclusion
+= Conclusion <chap:conclusion>
 
 // TODO: write conclusion

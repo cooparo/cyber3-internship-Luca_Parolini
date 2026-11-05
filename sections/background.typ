@@ -1,6 +1,5 @@
-// Background / State of the Art chapter.
+// Background chapter.
 
-= Background & State of the Art
+= Background <chap:background>
 
-// TODO: introduce the technology, theory, and prior work needed to
-// understand the project domain.
+// TODO: introduce the GRC concepts and the frameworks in scope.

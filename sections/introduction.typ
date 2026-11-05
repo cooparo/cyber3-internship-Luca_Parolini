@@ -1,5 +1,52 @@
-// Equivalent to sections/introduction.tex.
+// Introduction chapter.
 
-= Introduction
+#import "/setup/macros.typ": todo
 
-// TODO: write introduction
+= Introduction <chap:introduction>
+
+This report documents the work I carried out during my internship at SecuraTrack, from September 2026 to January 2027, as the third semester of the MSc in Cybersecurity at Aalborg University Copenhagen. The internship is worth 30 ECTS. The report has two parts: an academic part that presents the project and its results (@chap:background to @chap:discussion), and a reflective part on how the internship went (@chap:reflection).
+
+== Company Context <sec:company>
+
+SecuraTrack is a platform for unified security compliance. It collects data from security tools and maps that data to compliance frameworks, so that an organization can see in one place how its security controls relate to the requirements it is subject to. The platform is developed by CYSEG UG, a company based in Düsseldorf, Germany, which is at an early stage. My company supervisor was Nikolcho Panov, the founder and CEO. My university supervisors were Fengchun Zang and Loukas Kopanias.
+
+#todo[Confirm the company description with Nikolcho: team size, number of customers or pilots, and the current state of the platform. Keep it short and neutral.]
+
+== Motivation <sec:motivation>
+
+Organizations rarely work against a single framework. A company that sells to enterprise customers may be asked for a SOC 2 report, may use the CIS Controls to prioritize technical work, may use NIST CSF 2.0 to structure risk management, and may increasingly have to consider AI-specific requirements such as the EU AI Act. These frameworks differ in purpose, granularity and vocabulary. Some are catalogs of controls, some describe outcomes, some are criteria for an external attestation, and some describe adversary behavior rather than defensive measures. Comparing them directly is therefore not straightforward.
+
+For a compliance platform, this has a practical consequence. If data from a security tool is to be mapped to several frameworks, the platform needs an internal structure that sits between the tools and the frameworks. SecuraTrack uses a taxonomy of security domains for this purpose. Whether that taxonomy covers what each framework asks for, and where it does not, determines how far the platform can claim to support a framework.
+
+#todo[Add citations for the claim that organizations work against several frameworks at once, for example a survey or an official statement. Do not state it as a fact without a source.]
+
+== Problem Statement <sec:problem>
+
+The agreed project was a cross-framework gap analysis. Security and compliance frameworks are compared against a single SecuraTrack taxonomy, domain by domain, to show how well each framework covers each domain and where the gaps are. A second analysis applies the same idea to AI frameworks, using a separate taxonomy of AI control domains. The work is done at the level of domains, not individual controls. Normalized sub-controls were planned as a later stage, once the approach had been validated with the supervisors.
+
+The main research question is:
+
+#block(inset: (left: 1em))[
+  _How well do major security, risk, governance and AI frameworks cover the SecuraTrack domain taxonomies, and where are the gaps?_
+]
+
+It is supported by four sub-questions:
+
++ How can heterogeneous frameworks be compared against one domain taxonomy in a repeatable way?
++ Which domains are consistently well covered or poorly covered across framework types?
++ How do the EU AI Act, the NIST AI RMF and ISO/IEC 42001 compare against the SecuraTrack AI taxonomy?
++ What follows from the results for SecuraTrack's platform?
+
+#todo[Confirm the wording of the research questions with the supervisors before the Discussion and Conclusion are written.]
+
+== Scope and Delimitations <sec:scope>
+
+The cross-framework analysis uses a taxonomy of 24 security domains (ST-01 to ST-24). The frameworks in scope are CIS Controls v8.1, NIST CSF 2.0, SOC 2, COBIT 2019, ISO 22301, ISO 27005, HITRUST CSF and MITRE ATT&CK. The AI analysis uses a taxonomy of 22 AI domains and covers the EU AI Act, the NIST AI RMF 1.0 and ISO/IEC 42001:2023. During the internship I also reviewed the securatrack.ai web application and reported my findings to the company. These are included as a short section in @chap:results.
+
+#todo[Update this paragraph when the ISO 27005, HITRUST CSF and MITRE ATT&CK sheets are complete. If any of them stays out, say so here and why.]
+
+Several things are outside the scope of the report. The analysis is a mapping exercise and does not assess whether any organization complies with a framework. A low coverage rating does not mean a framework is weak. It often reflects what the framework is for, and MITRE ATT&CK, which describes adversary behavior, is not a governance framework. The mappings were made by one analyst, with AI assistance for some first drafts, and the coverage ratings involve judgment. I discuss this further in @chap:discussion. The agreed scope also included a tiered risk scoring model. #todo[State here whether the risk scoring model was dropped or is still planned, and why. The reason must come from the diary.]
+
+== Report Structure <sec:structure>
+
+@chap:background introduces the governance, risk and compliance concepts used in the report, the different types of framework, and a short profile of each framework in scope. @chap:sota reviews existing crosswalks and harmonization efforts and identifies the gap this project addresses. @chap:methodology describes the domain-first approach, the coverage scale, the gap types and the confidence levels, and how the mappings were produced and reviewed. @chap:results presents the findings for each framework and the comparison across them, for both the security and the AI frameworks. @chap:discussion interprets the results, discusses their implications for the platform and the threats to their validity, and outlines future work. @chap:reflection is the reflective part of the report. @chap:conclusion answers the research questions. The full mapping tables are in the appendices, followed by the weekly logbook.
