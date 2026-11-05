@@ -35,10 +35,35 @@ jobs:
       - name: Compile report
         run: typst compile main.typ Luca_Parolini_${{ env.VERSION }}.pdf
 
+      - name: Create word-level diff against previous version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          out=Luca_Parolini_${VERSION}_changes.diff
+          mkdir -p previous
+          gh release download latest --pattern 'Luca_Parolini_*.pdf' --dir previous 2>/dev/null || true
+          prev=$(find previous -name 'Luca_Parolini_*.pdf' | head -n1)
+          if [ -n "$prev" ]; then
+            sudo apt-get install -y --no-install-recommends poppler-utils
+            scripts/pdf-diff.sh "$prev" "Luca_Parolini_${VERSION}.pdf" > "$out"
+            [ -s "$out" ] || echo "No text changes since $(basename "$prev")." > "$out"
+          else
+            echo "No previous build found; nothing to compare against." > "$out"
+          fi
+
+      - name: Remove assets of previous versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view latest --json assets -q '.assets[].name' 2>/dev/null \
+            | while read -r name; do gh release delete-asset latest "$name" --yes; done || true
+
       - name: Publish latest release
         uses: softprops/action-gh-release@v3
         with:
           tag_name: latest
           name: Latest report build (v${{ env.VERSION }})
           body: Compiled from commit ${{ github.sha }} (version ${{ env.VERSION }}).
-          files: Luca_Parolini_${{ env.VERSION }}.pdf
+          files: |
+            Luca_Parolini_${{ env.VERSION }}.pdf
+            Luca_Parolini_${{ env.VERSION }}_changes.diff
