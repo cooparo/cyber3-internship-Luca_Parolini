@@ -142,11 +142,12 @@
   )
 }
 
-// Marker for missing content, sources or confirmations. Hidden in the
-// PDF by default; set show-todos to true to make them visible (red,
-// bold) while reviewing. The markers stay in the source either way, so
+// Marker for missing content, sources or confirmations. Visible (red,
+// bold) in normal builds; the release build hides them with
+//   typst compile --input hide-todos=true main.typ
+// The markers stay in the source either way, so
 // `grep -rn "#todo" sections` lists what remains.
-#let show-todos = false
+#let show-todos = sys.inputs.at("hide-todos", default: "false") != "true"
 #let todo(body) = if show-todos {
   text(fill: red, weight: "bold")[[TODO: #body]]
 }

@@ -33,7 +33,7 @@ jobs:
         uses: typst-community/setup-typst@v5
 
       - name: Compile report
-        run: typst compile main.typ Luca_Parolini_${{ env.VERSION }}.pdf
+        run: typst compile --input hide-todos=true main.typ Luca_Parolini_${{ env.VERSION }}.pdf
 
       - name: Create word-level diff against previous version
         env:
