@@ -14,13 +14,95 @@ The weekly entries below were drafted with AI assistance from the author's logge
 
 // Add one entry per week: (week number, (objective bullets), (progress bullets)).
 #logbook-table(entries: (
-  (1, ("Onboarding and platform familiarization",), ("Completed onboarding and became familiar with the SecuraTrack platform.",)),
-  (2, ("Continue onboarding and platform familiarization",), ("Gained working familiarity with the SecuraTrack platform.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (3, ("Review the CIS Controls framework ahead of the gap analysis",), ("Read the CIS Controls framework and built familiarity with it.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (4, ("Populate the CIS Controls v8.1 mapping in the Cross-Framework Gap Analysis",), ("Mapped the SecuraTrack domain taxonomy against CIS Controls v8.1 in the gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (5, ("Populate the EU AI Act mapping in the AI Framework Gap Analysis",), ("Mapped the SecuraTrack AI control taxonomy against the EU AI Act in the AI-framework gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (6, ("Populate the NIST AI RMF mapping in the AI Framework Gap Analysis",), ("Mapped the SecuraTrack AI control taxonomy against the NIST AI RMF in the AI-framework gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (7, ("Populate the NIST CSF 2.0 mapping in the Cross-Framework Gap Analysis",), ("Mapped the SecuraTrack domain taxonomy against NIST CSF 2.0 in the gap-analysis spreadsheet.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (8, ("Populate the SOC 2 mapping in the Cross-Framework Gap Analysis", "Populate the ISO/IEC 42001 mapping in the AI Framework Gap Analysis"), ("Mapped the SecuraTrack domain taxonomy against SOC 2 in the gap-analysis spreadsheet.", "Mapped the SecuraTrack AI control taxonomy against ISO/IEC 42001 in the AI-framework gap-analysis spreadsheet, completing the EU AI Act / NIST AI RMF / ISO 42001 comparison.", "Weekly meeting with SecuraTrack (Tuesday).")),
-  (9, ("Populate the COBIT 2019 and ISO 22301 mappings in the Cross-Framework Gap Analysis", "Review the securatrack.ai web application for functional and data-consistency issues"), ("Mapped the SecuraTrack domain taxonomy against COBIT 2019 and ISO 22301 in the gap-analysis spreadsheet.", "Reviewed the securatrack.ai web application and reported functional and data-consistency findings to SecuraTrack, including incomplete NIST CSF 2.0 subcategories and incorrect EU AI Act article references in the framework content.", "Weekly meeting with SecuraTrack (Tuesday).")),
+  (
+    1,
+    ("Onboarding and platform familiarization",),
+    (
+      "Completed onboarding and became familiar with the SecuraTrack platform.",
+    ),
+  ),
+  (
+    2,
+    ("Continue onboarding and platform familiarization",),
+    (
+      "Gained working familiarity with the SecuraTrack platform.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    3,
+    ("Review the CIS Controls framework ahead of the gap analysis",),
+    (
+      "Read the CIS Controls framework and built familiarity with it.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    4,
+    (
+      "Populate the CIS Controls v8.1 mapping in the Cross-Framework Gap Analysis",
+    ),
+    (
+      "Mapped the SecuraTrack domain taxonomy against CIS Controls v8.1 in the gap-analysis spreadsheet.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    5,
+    ("Populate the EU AI Act mapping in the AI Framework Gap Analysis",),
+    (
+      "Mapped the SecuraTrack AI control taxonomy against the EU AI Act in the AI-framework gap-analysis spreadsheet.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    6,
+    ("Populate the NIST AI RMF mapping in the AI Framework Gap Analysis",),
+    (
+      "Mapped the SecuraTrack AI control taxonomy against the NIST AI RMF in the AI-framework gap-analysis spreadsheet.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    7,
+    ("Populate the NIST CSF 2.0 mapping in the Cross-Framework Gap Analysis",),
+    (
+      "Mapped the SecuraTrack domain taxonomy against NIST CSF 2.0 in the gap-analysis spreadsheet.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    8,
+    (
+      "Populate the SOC 2 mapping in the Cross-Framework Gap Analysis",
+      "Populate the ISO/IEC 42001 mapping in the AI Framework Gap Analysis",
+    ),
+    (
+      "Mapped the SecuraTrack domain taxonomy against SOC 2 in the gap-analysis spreadsheet.",
+      "Mapped the SecuraTrack AI control taxonomy against ISO/IEC 42001 in the AI-framework gap-analysis spreadsheet, completing the EU AI Act / NIST AI RMF / ISO 42001 comparison.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    9,
+    (
+      "Populate the COBIT 2019 and ISO 22301 mappings in the Cross-Framework Gap Analysis",
+      "Review the securatrack.ai web application for functional and data-consistency issues",
+    ),
+    (
+      "Mapped the SecuraTrack domain taxonomy against COBIT 2019 and ISO 22301 in the gap-analysis spreadsheet.",
+      "Reviewed the securatrack.ai web application and reported functional and data-consistency findings to SecuraTrack, including incomplete NIST CSF 2.0 subcategories and incorrect EU AI Act article references in the framework content.",
+      "Weekly meeting with SecuraTrack (Tuesday).",
+    ),
+  ),
+  (
+    10,
+    (
+      "Populate the ISO 27005 and HITRUST CSF mappings in the Cross-Framework Gap Analysis",
+    ),
+    (
+      "Mapped the SecuraTrack domain taxonomy against ISO 27005 and HITRUST CSF in the gap-analysis spreadsheet.",
+      "Weekly meeting with SecuraTrack (Wednesday).",
+    ),
+  ),
 ))

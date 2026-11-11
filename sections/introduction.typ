@@ -10,8 +10,6 @@ This report documents the work I carried out during my internship at SecuraTrack
 
 SecuraTrack is a platform for unified security compliance. It collects data from security tools and maps that data to compliance frameworks, so that an organization can see in one place how its security controls relate to the requirements it is subject to. The platform is developed by CYSEG UG, a company based in Düsseldorf, Germany, which is at an early stage. My company supervisor was Nikolcho Panov, the founder and CEO. My university supervisors were Fengchun Zang and Loukas Kopanias.
 
-#todo[Confirm the company description with Nikolcho: team size, number of customers or pilots, and the current state of the platform. Keep it short and neutral.]
-
 == Motivation <sec:motivation>
 
 Organizations rarely work against a single framework. A company that sells to enterprise customers may be asked for a SOC 2 report, may use the CIS Controls to prioritize technical work, may use NIST CSF 2.0 to structure risk management, and may increasingly have to consider AI-specific requirements such as the EU AI Act. These frameworks differ in purpose, granularity and vocabulary. Some are catalogs of controls, some describe outcomes, some are criteria for an external attestation, and some describe adversary behavior rather than defensive measures. Comparing them directly is therefore not straightforward.
