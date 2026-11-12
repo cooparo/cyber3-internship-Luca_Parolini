@@ -142,8 +142,11 @@
   )
 }
 
-// Marker for missing content, sources or confirmations. Visible (red,
-// bold) in normal builds; the release build hides them with
+// Markers for missing content, sources or confirmations.
+//   #todo[...]     only for me: red, hidden in the release build
+//   #todo-sup[...] for me and the supervisors: orange, always shown,
+//                  also in the release build
+// The release build hides the first kind with
 //   typst compile --input hide-todos=true main.typ
 // The markers stay in the source either way, so
 // `grep -rn "#todo" sections` lists what remains.
@@ -151,3 +154,4 @@
 #let todo(body) = if show-todos {
   text(fill: red, weight: "bold")[[TODO: #body]]
 }
+#let todo-sup(body) = text(fill: rgb("#d97706"), weight: "bold")[[TODO (s): #body]]

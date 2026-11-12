@@ -10,7 +10,7 @@
 
 = Logbook
 
-The weekly entries below were drafted with AI assistance from the author's logged activity #cite(<ai_claude_logbook>).
+#cite(<ai_claude_logbook>, form: none)
 
 // Add one entry per week: (week number, (objective bullets), (progress bullets)).
 #logbook-table(entries: (

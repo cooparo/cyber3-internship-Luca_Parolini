@@ -13,7 +13,7 @@ From the repo root:
 typst compile main.typ main.pdf
 ```
 
-`TODO` markers are visible in local builds. The release build hides them with `--input hide-todos=true`.
+`#todo[...]` (only for the author) is visible in local builds and hidden in the release build with `--input hide-todos=true`. `#todo-sup[...]` (for the author and the supervisors) is shown in both.
 
 Or `typst watch main.typ main.pdf` to auto-rebuild on save. VS Code users can also install [Tinymist](https://marketplace.visualstudio.com/items?itemName=myriad-dreamin.tinymist) for a live preview instead.
 

@@ -4,7 +4,7 @@
 
 = Background <chap:background>
 
-This chapter introduces the concepts needed to read the rest of the report. It first explains what governance, risk and compliance (GRC) means for a platform such as SecuraTrack, then describes the main types of framework that appear in the analysis, and finally gives a short profile of each framework in scope. The profiles state what each framework is for, not how well it performs. This matters later, because a framework's purpose largely explains its coverage of the SecuraTrack domains.
+This chapter introduces the concepts needed to read the rest of the report. It first explains what governance, risk and compliance (GRC) means for a platform such as SecuraTrack, then describes the main types of framework that appear in the analysis, and finally gives a short profile of each framework in scope, grouped into security, AI and privacy. The profiles state what each framework is for, not how well it performs. This matters later, because a framework's purpose largely explains its coverage of the SecuraTrack domains.
 
 == Governance, Risk and Compliance <sec:grc>
 
@@ -20,12 +20,12 @@ The frameworks in this report do not all serve the same purpose, and comparing t
 - *Outcome and risk management frameworks* describe desired outcomes and a way to organize risk management, without prescribing exact technical controls. NIST CSF 2.0 and the NIST AI RMF belong here.
 - *Attestation criteria* define what an independent auditor evaluates. SOC 2 is based on the AICPA Trust Services Criteria and results in an examination report, not a certificate of implementation.
 - *Governance frameworks* describe how an organization directs and manages information and technology. COBIT 2019 is the example.
-- *Management system standards and guidance* describe how to establish and run a managed process, for example business continuity (ISO 22301), information security risk management (ISO/IEC 27005) or an AI management system (ISO/IEC 42001).
+- *Management system standards and guidance* describe how to establish and run a managed process, for example business continuity (ISO 22301), information security risk management (ISO/IEC 27005), an AI management system (ISO/IEC 42001) or a privacy information management system (ISO/IEC 27701).
 - *Integrated control sets* combine requirements from many sources into one assessable set. HITRUST CSF is the example.
 - *Threat knowledge bases* describe adversary behavior and are used to inform defense, not to define governance requirements. MITRE ATT&CK is the example.
-- *Regulation* sets legal obligations. The EU AI Act is the example in this report.
+- *Regulation* sets legal obligations. The EU AI Act and the GDPR are EU regulations, and the CCPA is a California state law.
 
-@tab:framework-types lists the frameworks in scope with their version, as recorded in the workbooks, and the type I assign to each.
+@tab:framework-types lists the frameworks in scope with their version and the type I assign to each. For the security and AI frameworks the version is the one recorded in the workbooks. The privacy frameworks have not been mapped yet.
 
 #figure(
   table(
@@ -37,12 +37,15 @@ The frameworks in this report do not all serve the same purpose, and comparing t
     [SOC 2], [Trust Services Criteria], [Attestation criteria],
     [COBIT], [2019], [Governance framework],
     [ISO 22301], [#todo[edition]], [Management system standard],
-    [ISO/IEC 27005], [#todo[edition]], [Risk management guidance],
-    [HITRUST CSF], [#todo[version]], [Integrated control set],
+    [ISO/IEC 27005], [2022], [Risk management guidance],
+    [HITRUST CSF], [v11.8.0], [Integrated control set],
     [MITRE ATT&CK], [#todo[version]], [Threat knowledge base],
     [EU AI Act], [Regulation (EU) 2024/1689], [Regulation],
     [NIST AI RMF], [1.0], [Outcome and risk management framework],
     [ISO/IEC 42001], [2023], [Management system standard],
+    [GDPR], [Regulation (EU) 2016/679], [Regulation],
+    [CCPA], [As amended by the CPRA], [Regulation (state law)],
+    [ISO/IEC 27701], [#todo[edition]], [Management system standard],
   ),
   caption: [Frameworks in scope, their versions and the type assigned in this report.],
 ) <tab:framework-types>
@@ -71,15 +74,15 @@ ISO 22301 specifies requirements for a business continuity management system, wh
 
 === ISO/IEC 27005
 
-ISO/IEC 27005 gives guidance on information security risk management. #todo[Add the official ISO citation, the edition and a verified description. The sheet for this framework is not yet complete.]
+ISO/IEC 27005 gives guidance on information security risk management. The workbook uses the 2022 edition. It is guidance for carrying out the risk assessment and risk treatment requirements of ISO/IEC 27001, and it is not a standard an organization is certified against. It describes a risk process and defines no security controls, which are selected from ISO/IEC 27001 Annex A or other sources during risk treatment. In the workbook this shows as 10 of the 24 domains marked not applicable, all of them control domains such as access management, cryptography and network security. #todo[Add the official ISO citation and check this description against it. The clause references come from my own reading recorded in the workbook.]
 
 === HITRUST CSF
 
-HITRUST describes the HITRUST CSF as a unified control library that harmonizes many standards and regulations into one set of controls, including ISO/IEC 27001 and 27002, NIST SP 800-53 Rev. 5, HIPAA, PCI and GDPR @hitrust_csf. It is the control set behind HITRUST assessments and certifications. Because it is built from other frameworks, it is itself an example of the harmonization that this project addresses from the platform side. #todo[Confirm the version used and complete once the sheet is filled in.]
+HITRUST describes the HITRUST CSF as a unified control library that harmonizes many standards and regulations into one set of controls, including ISO/IEC 27001 and 27002, NIST SP 800-53 Rev. 5, HIPAA, PCI and GDPR @hitrust_csf. It is the control set behind HITRUST assessments and certifications. Because it is built from other frameworks, it is itself an example of the harmonization that this project addresses from the platform side. The workbook uses version 11.8.0, which is organized in 14 control categories numbered 00 to 13, including one for privacy practices. Which requirement statements apply depends on the assessment type (e1, i1 or r2), so the depth of coverage varies with the assessment an organization chooses. #todo[Cite a HITRUST source for the v11.8.0 structure and the assessment types.]
 
 === MITRE ATT&CK
 
-MITRE ATT&CK is a knowledge base of adversary tactics and techniques based on real-world observations @mitre_attack. It includes matrices for Enterprise, Mobile and ICS environments, with techniques and sub-techniques grouped under tactics, and associated mitigations and detections. It is used as a foundation for threat models and methodologies. It is not a governance framework and does not define requirements for an organization to meet. A low coverage rating against the governance-oriented domains of the taxonomy is therefore expected, and I do not read it as a weakness of ATT&CK. #todo[Record the ATT&CK version used and complete once the sheet is filled in.]
+MITRE ATT&CK is a knowledge base of adversary tactics and techniques based on real-world observations @mitre_attack. It includes matrices for Enterprise, Mobile and ICS environments, with techniques and sub-techniques grouped under tactics, and associated mitigations and detections. It is used as a foundation for threat models and methodologies. It is not a governance framework and does not define requirements for an organization to meet. A low coverage rating against the governance-oriented domains of the taxonomy is therefore expected, and I do not read it as a weakness of ATT&CK. The mapping uses the Enterprise matrix. #todo[Record the ATT&CK version used. The Framework Inventory sheet leaves it blank.]
 
 == Frameworks for Artificial Intelligence <sec:profiles-ai>
 
@@ -97,4 +100,21 @@ The NIST AI Risk Management Framework was released on 26 January 2023 for volunt
 
 ISO/IEC 42001:2023 is a management system standard for AI @iso_42001. It applies at the level of the organization and asks it to establish, implement, maintain and continually improve an AI management system. #todo[Verify this description against the official ISO page, which could not be retrieved while writing this chapter. The standard text is licensed, so cite only what is publicly stated.]
 
-This chapter was drafted with AI assistance @ai_claude_background.
+== Frameworks for Privacy and Data Protection <sec:profiles-privacy>
+
+The third analysis covers three privacy and data protection frameworks: an EU regulation, a US state law and a management system standard. It is planned for the remaining weeks of the internship, so the profiles below only state what each framework is for. Privacy already appears at the edges of the security analysis. The security taxonomy has one domain for data protection and privacy (ST-05), the SOC 2 criteria include a privacy category, and HITRUST CSF has a control category for privacy practices. A dedicated analysis is needed because these frameworks ask for things a security taxonomy does not capture, such as a legal basis for processing and the rights of the individuals the data is about.
+
+=== GDPR
+
+The General Data Protection Regulation is Regulation (EU) 2016/679 @eu_gdpr. It has applied since 25 May 2018 and protects natural persons with regard to the processing of their personal data. It places obligations on controllers and processors, including principles for processing, the rights of data subjects, security of processing, notification of personal data breaches and data protection impact assessments. Only some of these are security requirements in the sense of the other frameworks in this report.
+
+=== CCPA and CPRA
+
+The California Consumer Privacy Act is a California state law that gives consumers rights over the personal information that businesses collect about them @ca_oag_ccpa. It took effect on 1 January 2020. The California Privacy Rights Act, approved by voters as Proposition 24 in 2020, amended the CCPA and added further consumer rights and business obligations, with most amendments in effect from 1 January 2023. The two are therefore one body of law, and I refer to it as the CCPA as amended by the CPRA. #todo[Check the dates and the description against the cited page and the statute text before the analysis starts.]
+
+=== ISO/IEC 27701
+
+ISO/IEC 27701 specifies requirements and guidance for a privacy information management system. The 2019 edition was written as an extension to ISO/IEC 27001 and ISO/IEC 27002. A revised edition was published in October 2025 as a standalone management system standard. #todo[Decide which edition the analysis uses, add the official ISO citation and verify the statement about the 2025 edition against it. It is based on secondary sources.]
+
+#cite(<ai_claude_background>, form: none)
+#cite(<ai_claude_privacy_update>, form: none)
