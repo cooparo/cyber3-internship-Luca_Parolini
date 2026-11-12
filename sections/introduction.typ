@@ -38,7 +38,7 @@ It is supported by three sub-questions:
 
 The cross-framework analysis uses a taxonomy of 24 security domains (ST-01 to ST-24). The frameworks in scope are CIS Controls v8.1, NIST CSF 2.0, SOC 2, COBIT 2019, ISO 22301, ISO 27005, HITRUST CSF and MITRE ATT&CK. All eight have been mapped. The AI analysis uses a taxonomy of 22 AI domains and covers the EU AI Act, the NIST AI RMF 1.0 and ISO/IEC 42001:2023. The privacy and data protection analysis covers the GDPR, the CCPA as amended by the CPRA, and ISO/IEC 27701. During the internship I also reviewed the securatrack.ai web application and reported my findings to the company. These are included as a short section in @chap:results.
 
-#todo[The privacy analysis is planned, not done. Update this paragraph with its taxonomy and domain count when the mappings are complete. If a framework stays out, say so here and why.]
+#todo-sup[The privacy analysis is planned, not done. Update this paragraph with its taxonomy and domain count when the mappings are complete. If a framework stays out, say so here and why.]
 
 Several things are outside the scope of the report. The analysis is a mapping exercise and does not assess whether any organization complies with a framework. A low coverage rating does not mean a framework is weak. It often reflects what the framework is for, and MITRE ATT&CK, which describes adversary behavior, is not a governance framework. The mappings were made by one analyst, with AI assistance for some first drafts, and the coverage ratings involve judgment. I discuss this further in @chap:discussion. The agreed scope also included a tiered risk scoring model. #todo[State here whether the risk scoring model was dropped or is still planned, and why. The reason must come from the diary.]
 
