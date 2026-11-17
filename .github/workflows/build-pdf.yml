@@ -1,8 +1,10 @@
 name: Build and publish report PDF
 
+# A release is made only when a version tag is pushed, e.g.:
+#   git tag v1.4 && git push origin v1.4
 on:
   push:
-    branches: [main]
+    tags: ['v*']
 
 permissions:
   contents: write
@@ -14,20 +16,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Bump version
-        run: |
-          current=$(cat VERSION)
-          new=$(awk -v v="$current" 'BEGIN { printf "%.1f", v + 0.1 }')
-          echo "$new" > VERSION
-          echo "VERSION=$new" >> "$GITHUB_ENV"
-
-      - name: Commit version bump
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add VERSION
-          git commit -m "Bump version to $VERSION"
-          git push origin HEAD:${{ github.ref }}
+      - name: Read version from tag
+        run: echo "VERSION=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
 
       - name: Setup Typst
         uses: typst-community/setup-typst@v5
@@ -41,7 +31,9 @@ jobs:
         run: |
           out=Luca_Parolini_${VERSION}_changes.diff
           mkdir -p previous
-          gh release download latest --pattern 'Luca_Parolini_*.pdf' --dir previous 2>/dev/null || true
+          prev_tag=$(gh release list --exclude-drafts --json tagName,createdAt \
+            -q "[.[] | select(.tagName != \"$GITHUB_REF_NAME\")] | sort_by(.createdAt) | last | .tagName // empty")
+          [ -n "$prev_tag" ] && gh release download "$prev_tag" --pattern 'Luca_Parolini_*.pdf' --dir previous 2>/dev/null || true
           prev=$(find previous -name 'Luca_Parolini_*.pdf' | head -n1)
           if [ -n "$prev" ]; then
             sudo apt-get install -y --no-install-recommends poppler-utils
@@ -51,19 +43,21 @@ jobs:
             echo "No previous build found; nothing to compare against." > "$out"
           fi
 
-      - name: Remove assets of previous versions
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release view latest --json assets -q '.assets[].name' 2>/dev/null \
-            | while read -r name; do gh release delete-asset latest "$name" --yes; done || true
-
-      - name: Publish latest release
+      - name: Publish release
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: latest
-          name: Latest report build (v${{ env.VERSION }})
+          tag_name: ${{ github.ref_name }}
+          name: Report v${{ env.VERSION }}
           body: Compiled from commit ${{ github.sha }} (version ${{ env.VERSION }}).
+          make_latest: true
           files: |
             Luca_Parolini_${{ env.VERSION }}.pdf
             Luca_Parolini_${{ env.VERSION }}_changes.diff
+
+      - name: Delete older releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --json tagName -q '.[].tagName' \
+            | grep -vx "$GITHUB_REF_NAME" \
+            | while read -r tag; do gh release delete "$tag" --yes --cleanup-tag; done
