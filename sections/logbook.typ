@@ -105,4 +105,15 @@
       "Weekly meeting with SecuraTrack (Wednesday).",
     ),
   ),
+  (
+    11,
+    (
+      "Populate the MITRE ATT&CK mapping in the Cross-Framework Gap Analysis",
+      "Draft the report chapters and prepare the first version for the supervisors",
+    ),
+    (
+      "Mapped the SecuraTrack domain taxonomy against MITRE ATT&CK v20 (Enterprise) in the gap-analysis spreadsheet and completed the comparison matrix covering all eight security frameworks.",
+      "Drafted the introduction and background chapters of the report, with sources and access dates for the framework profiles, including the privacy and data protection frameworks (GDPR, CCPA/CPRA, ISO/IEC 27701).",
+    ),
+  ),
 ))
