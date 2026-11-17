@@ -18,7 +18,7 @@ For a compliance platform, this has a practical consequence. If data from a secu
 
 == Problem Statement <sec:problem>
 
-The agreed project was a cross-framework gap analysis. Security and compliance frameworks are compared against a single SecuraTrack taxonomy, domain by domain, to show how well each framework covers each domain and where the gaps are. A second analysis applies the same idea to AI frameworks, using a separate taxonomy of AI control domains. A third analysis, planned for the remaining weeks of the internship, applies it to privacy and data protection frameworks. #todo[State which taxonomy the privacy analysis uses once its workbook is set up.] The work is done at the level of domains, not individual controls. Normalized sub-controls were planned as a later stage, once the approach had been validated with the supervisors.
+The agreed project was a cross-framework gap analysis. Security and compliance frameworks are compared against a single SecuraTrack taxonomy, domain by domain, to show how well each framework covers each domain and where the gaps are. A second analysis applies the same idea to AI frameworks, using a separate taxonomy of AI control domains. A third analysis applies it to privacy and data protection frameworks. #todo-sup[State which taxonomy the privacy analysis uses once its workbook is set up.] The work is done at the level of domains, not individual controls. Normalized sub-controls were planned as a later stage, once the approach had been validated with the supervisors.
 
 The main research question is:
 
@@ -32,19 +32,16 @@ It is supported by three sub-questions:
 + Which domains are consistently well covered or poorly covered across framework types in each of the three analyses?
 + What follows from the results for SecuraTrack's platform?
 
-#todo-sup[Confirm the wording of the research questions with the supervisors before the Discussion and Conclusion are written.]
+#todo-sup[Confirm the wording of the research questions with the supervisors.]
 
 == Scope and Delimitations <sec:scope>
 
 The cross-framework analysis uses a taxonomy of 24 security domains (ST-01 to ST-24). The frameworks in scope are CIS Controls v8.1, NIST CSF 2.0, SOC 2, COBIT 2019, ISO 22301, ISO 27005, HITRUST CSF and MITRE ATT&CK. All eight have been mapped. The AI analysis uses a taxonomy of 22 AI domains and covers the EU AI Act, the NIST AI RMF 1.0 and ISO/IEC 42001:2023. The privacy and data protection analysis covers the GDPR, the CCPA as amended by the CPRA, and ISO/IEC 27701. During the internship I also reviewed the securatrack.ai web application and reported my findings to the company. These are included as a short section in @chap:results.
 
-#todo-sup[The privacy analysis is planned, not done. Update this paragraph with its taxonomy and domain count when the mappings are complete. If a framework stays out, say so here and why.]
+#todo-sup[The privacy analysis is planned, not done. Update this paragraph with its taxonomy and domain count when the mappings are complete.]
 
 Several things are outside the scope of the report. The analysis is a mapping exercise and does not assess whether any organization complies with a framework. A low coverage rating does not mean a framework is weak. It often reflects what the framework is for, and MITRE ATT&CK, which describes adversary behavior, is not a governance framework. The mappings were made by one analyst, with AI assistance for some first drafts, and the coverage ratings involve judgment. I discuss this further in @chap:discussion. The agreed scope also included a tiered risk scoring model. #todo[State here whether the risk scoring model was dropped or is still planned, and why. The reason must come from the diary.]
 
 == Report Structure <sec:structure>
 
 @chap:background introduces the governance, risk and compliance concepts used in the report, the different types of framework, and a short profile of each framework in scope. @chap:sota reviews existing crosswalks and harmonization efforts and identifies the gap this project addresses. @chap:methodology describes the domain-first approach, the coverage scale, the gap types and the confidence levels, and how the mappings were produced and reviewed. @chap:results presents the findings for each framework and the comparison across them, for the security, AI and privacy frameworks. @chap:discussion interprets the results, discusses their implications for the platform and the threats to their validity, and outlines future work. @chap:reflection is the reflective part of the report. @chap:conclusion answers the research questions. The full mapping tables are in the appendices, followed by the weekly logbook.
-
-#cite(<ai_claude_introduction>, form: none)
-#cite(<ai_claude_privacy_update>, form: none)
