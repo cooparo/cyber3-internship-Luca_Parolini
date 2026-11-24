@@ -4,13 +4,13 @@
 
 = Background <chap:background>
 
-This chapter introduces the concepts needed to read the rest of the report. It first explains what governance, risk and compliance (GRC) means for a platform such as SecuraTrack, then describes the main types of framework that appear in the analysis, and finally gives a short profile of each framework in scope, grouped into security, AI and privacy. The profiles state what each framework is for, not how well it performs. This matters later, because a framework's purpose largely explains its coverage of the SecuraTrack domains.
+This chapter introduces the concepts needed to read the rest of the report. It first explains what governance, risk and compliance (GRC) means for a platform such as SecuraTrack, then describes the main types of framework that appear in the analysis, and finally gives a short profile of each framework in scope, grouped into security, AI and privacy. The profiles describe what each framework is for without judging how well it performs, because a framework's purpose largely explains how well it covers the SecuraTrack domains.
 
 == Governance, Risk and Compliance <sec:grc>
 
 GRC describes the combined activities an organization uses to direct its security and technology work (governance), to identify and treat threats to its objectives (risk management), and to show that it meets internal policies and external obligations (compliance). In practice these activities rely on frameworks: published documents that name the topics an organization should address, and sometimes the evidence it should be able to show.
 
-Compliance work usually starts from an external reason. A customer may ask for an attestation report, a regulator may impose legal obligations, or the organization may choose a framework to structure its own program. Each reason leads to a different framework, and a single organization often ends up with several. The same technical fact, such as multi-factor authentication being enforced for administrators, can satisfy a requirement in one framework and only support a requirement in another. A compliance platform that collects such facts from security tools has to decide which requirements each fact belongs to. This is the problem the SecuraTrack taxonomy is meant to solve, and it is the reason a mapping between the taxonomy and each framework is useful.
+Compliance work usually starts from an external reason. A customer may ask for an attestation report, a regulator may impose legal obligations, or the organization may choose a framework to structure its own program. Each reason leads to a different framework, and a single organization often ends up with several. The same technical fact, such as multi-factor authentication being enforced for administrators, can satisfy a requirement in one framework and only support a requirement in another. A compliance platform that collects such facts from security tools has to decide which requirements each fact belongs to. The SecuraTrack taxonomy is meant to solve this problem, which is why a mapping between the taxonomy and each framework is useful.
 
 == Types of Framework <sec:framework-types>
 
@@ -86,7 +86,7 @@ MITRE ATT&CK is a knowledge base of adversary tactics and techniques based on re
 
 == Frameworks for Artificial Intelligence <sec:profiles-ai>
 
-The second analysis in this project covers three AI frameworks of different types: a regulation, a voluntary risk framework and a management system standard. Using a separate taxonomy for them is justified by their focus on AI governance, risk, transparency, human oversight and lifecycle management, which the security taxonomy does not capture.
+The second analysis in this project covers three AI frameworks of different types: a regulation, a voluntary risk framework and a management system standard. They get their own taxonomy because they focus on AI governance, risk, transparency, human oversight and lifecycle management, which the security taxonomy does not capture.
 
 === EU AI Act
 
