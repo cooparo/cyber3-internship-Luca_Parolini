@@ -15,8 +15,8 @@
 
 // ----- Frontmatter (no header/footer, then TOC/preface/abbreviations
 // with header/footer, all roman-numbered) -----
-#include "sections/front_pages/frontpage.typ"
-#include "sections/front_pages/titlepage.typ"
+#include "sections/front_pages/01_frontpage.typ"
+#include "sections/front_pages/02_titlepage.typ"
 
 #show: styled-page.with(
   numbering: "i",
@@ -27,8 +27,8 @@
 
 #outline(title: "Contents", indent: auto)
 
-#include "sections/front_pages/preface.typ"
-#include "sections/front_pages/abbreviations.typ"
+#include "sections/front_pages/03_preface.typ"
+#include "sections/front_pages/04_abbreviations.typ"
 
 // ----- Mainmatter (arabic numbering) -----
 #show: styled-page.with(
@@ -39,17 +39,17 @@
 #counter(page).update(1)
 #set heading(numbering: "1.1")
 
-#include "sections/introduction.typ"
-#include "sections/background.typ"
-#include "sections/state_of_the_art.typ"
-#include "sections/methodology.typ"
-#include "sections/results.typ"
-#include "sections/discussion.typ"
-#include "sections/reflection.typ"
-#include "sections/conclusion.typ"
+#include "sections/01_introduction.typ"
+#include "sections/02_background.typ"
+#include "sections/03_state_of_the_art.typ"
+#include "sections/04_methodology.typ"
+#include "sections/05_results.typ"
+#include "sections/06_discussion.typ"
+#include "sections/07_reflection.typ"
+#include "sections/08_conclusion.typ"
 
 // ----- Bibliography -----
-#bibliography("sections/bibliography.bib", title: "References", style: "ieee")
+#bibliography("sections/09_bibliography.bib", title: "References", style: "ieee")
 
 // ----- Appendix (alph-numbered pages; switch to "i" if it grows past
 // ~27 pages, matching the original template's note) -----
@@ -62,7 +62,7 @@
 #counter(heading).update(0)
 #set heading(numbering: "A.1")
 
-#include "sections/appendix.typ"
+#include "sections/10_appendix.typ"
 
 // ----- Logbook (end of report; excluded from the page limit) -----
-#include "sections/logbook.typ"
+#include "sections/11_logbook.typ"
