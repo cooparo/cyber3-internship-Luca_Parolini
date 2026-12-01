@@ -45,8 +45,8 @@
 #include "sections/04_methodology.typ"
 #include "sections/05_results.typ"
 #include "sections/06_discussion.typ"
-#include "sections/07_reflection.typ"
-#include "sections/08_conclusion.typ"
+#include "sections/07_conclusion.typ"
+#include "sections/08_reflection.typ"
 
 // ----- Bibliography -----
 #bibliography("sections/09_bibliography.bib", title: "References", style: "ieee")
