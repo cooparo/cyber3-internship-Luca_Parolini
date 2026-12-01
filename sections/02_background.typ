@@ -25,76 +25,84 @@ The frameworks in this report do not all serve the same purpose, and comparing t
 - *Threat knowledge bases* describe adversary behavior and are used to inform defense, not to define governance requirements. MITRE ATT&CK is the example.
 - *Regulation* sets legal obligations. The EU AI Act and the GDPR are EU regulations, and the CCPA is a California state law.
 
-@tab:framework-types lists the frameworks in scope with their version and the type I assign to each. For the security and AI frameworks the version is the one recorded in the workbooks. The privacy frameworks have not been mapped yet.
+@tab:framework-types lists the frameworks in scope with the version recorded in the workbooks, the type I assign to each, and what each is for. The purpose largely explains how much of the SecuraTrack taxonomy a framework can be expected to cover. The sections after the table give only what matters for interpreting the mappings. Version histories and further detail are in @app:profiles[Appendix].
 
 #figure(
-  table(
-    columns: (auto, auto, 1fr),
-    align: (left, left, left),
-    table.header([*Framework*], [*Version used*], [*Type*]),
-    [CIS Controls], [v8.1], [Control catalog],
-    [NIST CSF], [2.0], [Outcome and risk management framework],
-    [SOC 2], [Trust Services Criteria], [Attestation criteria],
-    [COBIT], [2019], [Governance framework],
-    [ISO 22301], [2019], [Management system standard],
-    [ISO/IEC 27005], [2022], [Risk management guidance],
-    [HITRUST CSF], [v11.8.0], [Integrated control set],
-    [MITRE ATT&CK], [v20], [Threat knowledge base],
-    [EU AI Act], [Regulation (EU) 2024/1689], [Regulation],
-    [NIST AI RMF], [1.0], [Outcome and risk management framework],
-    [ISO/IEC 42001], [2023], [Management system standard],
-    [GDPR], [Regulation (EU) 2016/679], [Regulation],
-    [CCPA], [As amended by the CPRA], [Regulation (state law)],
-    [ISO/IEC 27701], [2025], [Management system standard],
-  ),
-  caption: [Frameworks in scope, their versions and the type assigned in this report.],
+  {
+    set text(size: 9pt)
+    set par(justify: false)
+    table(
+      columns: (auto, auto, 1fr, 1fr),
+      align: left,
+      inset: 5pt,
+      table.header([*Framework*], [*Version used*], [*Type*], [*Purpose*]),
+      table.cell(colspan: 4)[_Security, risk and governance (24 security domains)_],
+      [CIS Controls], [v8.1], [Control catalog], [Prioritized technical safeguards],
+      [NIST CSF], [2.0], [Outcome and risk management framework], [Outcomes for managing cybersecurity risk],
+      [SOC 2], [Trust Services Criteria], [Attestation criteria], [Criteria for an independent auditor's report],
+      [COBIT], [2019], [Governance framework], [Governance and management of enterprise IT],
+      [ISO 22301], [2019], [Management system standard], [Business continuity management],
+      [ISO/IEC 27005], [2022], [Risk management guidance], [Information security risk management],
+      [HITRUST CSF], [v11.8.0], [Integrated control set], [One assessable control set built from many sources],
+      [MITRE ATT&CK], [v20 (Enterprise)], [Threat knowledge base], [Adversary tactics and techniques],
+      table.cell(colspan: 4)[_Artificial intelligence (22 AI domains)_],
+      [EU AI Act], [Regulation (EU) 2024/1689], [Regulation], [Legal obligations for AI by risk level],
+      [NIST AI RMF], [1.0], [Outcome and risk management framework], [Voluntary AI risk management],
+      [ISO/IEC 42001], [2023], [Management system standard], [AI management system],
+      table.cell(colspan: 4)[_Privacy and data protection (20 privacy domains)_],
+      [GDPR], [Regulation (EU) 2016/679], [Regulation], [Protection of personal data in the EU],
+      [CCPA], [As amended by the CPRA], [Regulation (state law)], [Consumer privacy rights in California],
+      [ISO/IEC 27701], [2025], [Management system standard], [Privacy information management system],
+    )
+  },
+  caption: [Frameworks in scope, their versions, the type assigned in this report and their purpose.],
 ) <tab:framework-types>
 
 == Frameworks for Security, Risk and Governance <sec:profiles-security>
 
 === CIS Controls v8.1
 
-The CIS Controls are a prioritized set of safeguards published by the Center for Internet Security. Version 8.1 is described by CIS as an iterative update to version 8 @cis_v81. Its changes include the addition of the Govern function taken from NIST CSF 2.0, a realignment of its mappings to CSF 2.0, new and expanded glossary definitions, and revised asset classes. Because the Controls are written as concrete safeguards, they tend to map closely to technical domains such as access control, asset management and vulnerability management.
+The CIS Controls are a prioritized set of safeguards published by the Center for Internet Security @cis_v81. Because they are written as concrete safeguards, they tend to map closely to technical domains such as access control, asset management and vulnerability management.
 
 === NIST Cybersecurity Framework 2.0
 
-NIST CSF 2.0 is a framework for managing cybersecurity risk @nist_csf2 @nist_cswp29. It is organized around six functions: Govern, Identify, Protect, Detect, Respond and Recover. It describes outcomes and leaves the choice of controls to the organization. Version 2.0 was published on 26 February 2024 as NIST CSWP 29 and added the Govern function, which covers risk management strategy, roles and policy.
+NIST CSF 2.0 is a framework for managing cybersecurity risk, organized around six functions: Govern, Identify, Protect, Detect, Respond and Recover @nist_csf2 @nist_cswp29. It describes outcomes and leaves the choice of controls to the organization, so it tends to cover domains broadly but with little technical detail.
 
 === SOC 2
 
-SOC 2 is part of the System and Organization Controls services that certified public accountants provide for service organizations @aicpa_soc. A SOC 2 examination evaluates a service organization against the AICPA Trust Services Criteria, which cover five areas: security, availability, processing integrity, confidentiality and privacy @aicpa_tsc. The version in use is the 2017 criteria with the points of focus revised in 2022. The 2022 revision changed the guidance, not the criteria. The result is a report issued by an independent auditor.
+A SOC 2 examination evaluates a service organization against the AICPA Trust Services Criteria, which cover security, availability, processing integrity, confidentiality and privacy @aicpa_soc @aicpa_tsc. The result is a report issued by an independent auditor, not a list of controls to implement.
 
 === COBIT 2019
 
-COBIT 2019 is ISACA's framework for the governance and management of enterprise information and technology @isaca_cobit. Its core model contains 40 governance and management objectives. COBIT is concerned with how an organization directs and controls technology, including alignment with business goals, risk, resources and performance measurement, and less with specific technical safeguards. I therefore expect its strongest coverage in the governance, risk and performance domains of the taxonomy.
+COBIT 2019 is ISACA's framework for the governance and management of enterprise information and technology, with 40 governance and management objectives @isaca_cobit. It is concerned with how an organization directs and controls technology more than with specific technical safeguards, so I expect its strongest coverage in the governance, risk and performance domains of the taxonomy.
 
 === ISO 22301 <sec:iso22301>
 
-ISO 22301:2019 specifies requirements for a business continuity management system @iso_22301, which is the part of an organization's management that prepares for, responds to and recovers from disruptive incidents. Its scope is resilience and continuity, so it asks for little on technical safeguards such as access control or cryptography. Its requirements apply to the business continuity management system and not to the security program as a whole.
+ISO 22301:2019 specifies requirements for a business continuity management system @iso_22301. Its scope is resilience and continuity, so it asks for little on technical safeguards such as access control or cryptography.
 
 === ISO/IEC 27005
 
-ISO/IEC 27005 gives guidance on managing information security risks to support the implementation of an information security management system based on ISO/IEC 27001 @iso_27005. The 2022 edition is used here. The guidance covers the whole risk management cycle: assessment, treatment, communication, monitoring and review. It describes a risk management process and does not prescribe technical control measures.
+ISO/IEC 27005:2022 gives guidance on managing information security risks within an information security management system based on ISO/IEC 27001 @iso_27005. It describes a risk management process and does not prescribe technical control measures.
 
 === HITRUST CSF
 
-HITRUST describes the HITRUST CSF as a unified control library that harmonizes many standards and regulations into one set of controls, including ISO/IEC 27001 and 27002, NIST SP 800-53 Rev. 5, HIPAA, PCI and GDPR @hitrust_csf. It is the control set behind HITRUST assessments and certifications. Because it is built from other frameworks, it is itself an example of the harmonization that this project addresses from the platform side. The workbook uses version 11.8.0, released in May 2026 @hitrust_v1180, which is organized in 14 control categories numbered 00 to 13, including one for privacy practices @hitrust_intro1180. Which requirement statements apply depends on the assessment type (e1, i1 or r2) @hitrust_assessments, so the depth of coverage varies with the assessment an organization chooses.
+HITRUST CSF is a unified control library that harmonizes many standards and regulations into one set of controls @hitrust_csf. Because it is built from other frameworks, it is itself an example of the harmonization that this project addresses from the platform side. Which requirements apply depends on the assessment type @hitrust_assessments, so the depth of coverage varies with the assessment an organization chooses.
 
 === MITRE ATT&CK
 
-MITRE ATT&CK is a knowledge base of adversary tactics and techniques based on real-world observations @mitre_attack. It includes matrices for Enterprise, Mobile and ICS environments, with techniques and sub-techniques grouped under tactics, and associated mitigations and detections. It is used as a foundation for threat models and methodologies. It is not a governance framework and does not define requirements for an organization to meet. A low coverage rating against the governance-oriented domains of the taxonomy is therefore expected, and I do not read it as a weakness of ATT&CK. The mapping uses the Enterprise matrix of ATT&CK v20, released on 13 October 2026 @mitre_attack_updates.
+MITRE ATT&CK is a knowledge base of adversary tactics and techniques based on real-world observations @mitre_attack. It does not define requirements for an organization to meet. A low coverage rating against the governance-oriented domains of the taxonomy is therefore expected, and I do not read it as a weakness of ATT&CK.
 
 == Frameworks for Artificial Intelligence <sec:profiles-ai>
 
-The second analysis in this project covers three AI frameworks of different types: a regulation, a voluntary risk framework and a management system standard. They get their own taxonomy because they focus on AI governance, risk, transparency, human oversight and lifecycle management, which the security taxonomy does not capture.
+The second analysis covers three AI frameworks of different types: a regulation, a voluntary risk framework and a management system standard. They get their own taxonomy because they focus on AI governance, risk, transparency, human oversight and lifecycle management, which the security taxonomy does not capture.
 
 === EU AI Act
 
-The EU AI Act is Regulation (EU) 2024/1689 @eu_ai_act. It takes a risk-based approach and distinguishes four levels: unacceptable risk, which is prohibited, high risk, which is subject to strict obligations such as risk management, data quality, documentation and human oversight, transparency risk, which carries disclosure duties, and minimal risk, which has no specific rules @eu_ai_act_overview. The Regulation entered into force on 1 August 2024, and its obligations apply in stages @eu_ai_act_overview. Which obligations apply to an organization depends on its role, the type of AI system or model, and the risk classification. For the mapping, this means that a requirement not applying to a given actor is recorded as not applicable and is not treated as a gap.
+The EU AI Act, Regulation (EU) 2024/1689, takes a risk-based approach with four levels: unacceptable, high, transparency and minimal risk @eu_ai_act @eu_ai_act_overview. Which obligations apply depends on the organization's role, the type of AI system and its risk level. In the mapping, a requirement that does not apply to a given actor is recorded as not applicable and is not treated as a gap.
 
 === NIST AI RMF 1.0
 
-The NIST AI Risk Management Framework was released on 26 January 2023 for voluntary use @nist_airmf. It is organized around four functions: Govern, Map, Measure and Manage. NIST states that the framework is being revised, so I record the version used in the workbook @nist_airmf.
+The NIST AI Risk Management Framework is a voluntary framework organized around four functions: Govern, Map, Measure and Manage @nist_airmf.
 
 === ISO/IEC 42001:2023
 
@@ -102,19 +110,24 @@ ISO/IEC 42001:2023 is a management system standard for AI @iso_42001. It applies
 
 == Frameworks for Privacy and Data Protection <sec:profiles-privacy>
 
-The third analysis covers three privacy and data protection frameworks: an EU regulation, a US state law and a management system standard. The profiles below describe what each framework is for and which version the analysis uses. #todo-sup[The privacy analysis is not done yet. When its mappings are complete, add a sentence on how the taxonomy was applied here and remove this note.] Privacy already appears at the edges of the security analysis. The security taxonomy has one domain for data protection and privacy (ST-05), the SOC 2 criteria include a privacy category, and HITRUST CSF has a control category for privacy practices. A dedicated analysis is needed because these frameworks ask for things a security taxonomy does not capture, such as a legal basis for processing and the rights of the individuals the data is about.
+The third analysis covers three privacy and data protection frameworks: an EU regulation, a US state law and a management system standard. Privacy already appears at the edges of the security analysis. The security taxonomy has one domain for data protection and privacy (ST-05), the SOC 2 criteria include a privacy category, and HITRUST CSF has a control category for privacy practices. A dedicated analysis is needed because these frameworks ask for things a security taxonomy does not capture, such as a legal basis for processing and the rights of the individuals the data is about. It therefore uses its own taxonomy of 20 privacy domains.
 
 === GDPR
 
-The General Data Protection Regulation is Regulation (EU) 2016/679 @eu_gdpr. It has applied since 25 May 2018 and protects natural persons with regard to the processing of their personal data. It places obligations on controllers and processors, including principles for processing, the rights of data subjects, security of processing, notification of personal data breaches and data protection impact assessments. Only some of these are security requirements in the sense of the other frameworks in this report.
+The General Data Protection Regulation, Regulation (EU) 2016/679, protects natural persons with regard to the processing of their personal data @eu_gdpr. It places obligations on controllers and processors, including principles for processing, the rights of data subjects, security of processing, breach notification and data protection impact assessments. Only some of these are security requirements in the sense of the other frameworks in this report.
 
 === CCPA and CPRA
 
-The California Consumer Privacy Act is a California state law that gives consumers rights over the personal information that businesses collect about them @ca_oag_ccpa. It took effect on 1 January 2020 @ca_civ_code_ccpa. The California Privacy Rights Act, approved by voters as Proposition 24 in 2020, amended the CCPA and added further consumer rights and business obligations, with most amendments in effect from 1 January 2023. The two are therefore one body of law, and I refer to it as the CCPA as amended by the CPRA.
+The California Consumer Privacy Act gives consumers rights over the personal information that businesses collect about them @ca_oag_ccpa. The California Privacy Rights Act amended it, and I refer to the two as the CCPA as amended by the CPRA.
 
 === ISO/IEC 27701
 
-ISO/IEC 27701:2025 sets out requirements for establishing, implementing, maintaining and continually improving a privacy information management system, and gives guidance for putting them into practice @iso_27701. It is designed for organizations that act as controllers or processors of personally identifiable information. The 2025 edition is the second edition, published in October 2025. It replaces the 2019 edition, which has been withdrawn, and it is an independent management system standard. The analysis uses the 2025 edition.
+ISO/IEC 27701:2025 sets out requirements and guidance for a privacy information management system, for organizations that act as controllers or processors of personally identifiable information @iso_27701.
+
+== Summary <sec:background-summary>
+
+The frameworks in scope differ in type and purpose, and each has been mapped by others in some form. Existing approaches, reviewed in @chap:sota, either relate one framework to another control by control, or map many frameworks onto a common control set owned by the organization that maintains it, and most stay within one area: security, AI or privacy. None of them shows how frameworks of different types relate to the domain taxonomy of a compliance platform, which is the question SecuraTrack needs answered. That is the gap this analysis addresses.
 
 #cite(<ai_claude_background>, form: none)
 #cite(<ai_claude_privacy_update>, form: none)
+#cite(<ai_claude_supervisor_feedback>, form: none)
