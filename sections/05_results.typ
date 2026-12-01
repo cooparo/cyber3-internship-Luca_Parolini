@@ -4,6 +4,9 @@
 
 // TODO: present findings and evaluate them against the objectives
 // and deliverables stated in the Project Description chapter.
+// Keep the gap distinction from @sec:problem: a gap is a fit issue with the
+// SecuraTrack taxonomy, not a framework deficiency (scope differences and
+// N/A are not weaknesses).
 //
 // Moved from the Background profiles; belongs here as findings (from the
 // Drive workbook SecuraTrack_Gap_Analys, re-check before use):
