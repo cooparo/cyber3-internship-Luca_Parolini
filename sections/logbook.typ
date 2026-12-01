@@ -116,4 +116,24 @@
       "Drafted the introduction and background chapters of the report, with sources and access dates for the framework profiles, including the privacy and data protection frameworks (GDPR, CCPA/CPRA, ISO/IEC 27701).",
     ),
   ),
+  (
+    12,
+    (
+      "Set up a Privacy Framework Gap Analysis for CCPA/CPRA, GDPR and ISO/IEC 27701, analogous to the security gap analysis",
+    ),
+    (
+      "Created the privacy gap-analysis workbook with a taxonomy of 20 common SecuraTrack privacy domains, a framework inventory with the platform control counts (CCPA/CPRA 57, GDPR 49, ISO/IEC 27701 58) and official sources, and the coverage and gap-type scales reused from the security gap analysis.",
+      "Recorded open issues for SecuraTrack, including which ISO/IEC 27701 edition (2019 or 2025) the platform implements and the need to export the actual platform control IDs.",
+    ),
+  ),
+  (
+    13,
+    (
+      "Populate the CCPA/CPRA, GDPR and ISO/IEC 27701 mappings in the Privacy Framework Gap Analysis",
+    ),
+    (
+      "Mapped the SecuraTrack privacy domains against CCPA/CPRA (Cal. Civ. Code and CPPA regulations), GDPR articles and ISO/IEC 27701 controls (2025 and 2019 numbering), with coverage, gap type and reasoning per domain.",
+      "Filled in the privacy comparison matrix across the three frameworks.",
+    ),
+  ),
 ))
