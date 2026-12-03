@@ -44,7 +44,6 @@
   period: "",
   participant: "",
   supervisors: (),
-  date: none,
   department: "",
   university: "Aalborg University",
   website: "",
@@ -90,10 +89,6 @@
 
       *Supervisor(s):* \
       #for s in supervisors [#s \ ]
-      #v(0.8em)
-
-      *Date of Completion:* \
-      #if date != none [#date] else [#datetime.today().display("[day padding:none] [month repr:long] [year]")]
     ],
     [
       *Abstract:*

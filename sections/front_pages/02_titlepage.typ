@@ -12,7 +12,6 @@
   supervisors: ("Fengchun Zang", "Loukas Kopanias"),
   department: "Department of Electronic Systems",
   website: "https://www.es.aau.dk",
-  date: "6 January 2027",
   abstract: [
     // TODO: write your abstract here
   ],
