@@ -1,0 +1,67 @@
+domain,name,objective
+ST-01,Governance & Security Management,Govern and direct the security program
+ST-02,Risk Management,"Identify, assess, treat and monitor security risk"
+ST-03,Asset Management,"Identify and manage information, technology and service assets"
+ST-04,Identity & Access Management,"Ensure appropriate identities, authentication and access"
+ST-05,Data Protection & Privacy,Protect information throughout its lifecycle
+ST-06,Cryptography,Protect information using approved cryptographic controls
+ST-07,Key & Secrets Management,"Generate, store, rotate and retire cryptographic keys and secrets securely"
+ST-08,Secure Configuration & Change Management,Maintain secure baselines and controlled changes
+ST-09,Vulnerability & Patch Management,Identify and remediate technical vulnerabilities
+ST-10,Network & Infrastructure Security,Protect networks and infrastructure
+ST-11,Endpoint & Malware Protection,Protect endpoints and workloads from malicious activity
+ST-12,"Logging, Monitoring & Detection","Record, monitor and detect security-relevant activity"
+ST-13,Threat Management,Understand and use threat information and adversary behavior
+ST-14,Incident Response,"Prepare for, manage and learn from security incidents"
+ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience
+ST-16,Business Continuity,Maintain critical business operations through disruption
+ST-17,Third-Party & Supply Chain Risk,Manage security risk arising from suppliers and dependencies
+ST-18,Secure Development & Application Security,Build and maintain secure applications and software
+ST-19,Security Testing & Assurance,Verify security controls are designed and operating effectively
+ST-20,Security Awareness & Human Resources,Manage people-related security responsibilities and risks
+ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets"
+ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation"
+ST-23,Service & Operations Management,Operate technology services securely and reliably
+ST-24,Measurement & Continuous Improvement,Measure and improve security and resilience performance
+AI-01,AI Governance & Accountability,"Establish AI governance, ownership, accountability, policies and oversight."
+AI-02,"Legal, Regulatory & Compliance Management","Identify, document and manage applicable AI legal, regulatory and contractual obligations."
+AI-03,AI Risk Management,"Identify, assess, prioritize, treat and monitor AI risks throughout the lifecycle."
+AI-04,AI System Inventory & Classification,"Maintain an inventory of AI systems/models and classify them by use, context, risk and applicability."
+AI-05,"Intended Purpose, Context & Impact","Define intended purpose, users, deployment context, foreseeable misuse and potential impacts."
+AI-06,"Roles, Competence & AI Literacy","Define AI responsibilities and ensure relevant personnel have appropriate competence, training and AI literacy."
+AI-07,Data Governance & Data Quality,"Govern data provenance, quality, relevance, representativeness, preparation and lifecycle."
+AI-08,Privacy & Personal Data Protection,Identify and manage privacy and personal-data risks associated with AI systems.
+AI-09,"Fairness, Bias & Non-Discrimination","Identify, evaluate and mitigate harmful bias, unfairness and discriminatory outcomes."
+AI-10,Transparency & User Information,"Provide appropriate information about AI use, capabilities, limitations, operation and relevant risks."
+AI-11,Explainability & Interpretability,"Support appropriate understanding and explanation of AI outputs, behavior and decision factors."
+AI-12,Human Oversight & Intervention,"Define effective human oversight, review, intervention and override mechanisms."
+AI-13,Technical Documentation & Traceability,"Maintain sufficient technical documentation, records, lineage and traceability across the AI lifecycle."
+AI-14,Logging & Record Keeping,"Generate, retain and protect logs and records needed for monitoring, traceability and accountability."
+AI-15,"Accuracy, Validity & Reliability","Define, test and monitor accuracy, validity, reliability and performance against intended objectives."
+AI-16,"Safety, Robustness & Resilience",Manage safety risks and ensure AI systems behave robustly and resiliently under expected conditions.
+AI-17,Cybersecurity & AI Security,"Protect AI systems, models, data and supporting infrastructure against security threats and misuse."
+AI-18,"Testing, Evaluation, Verification & Validation","Plan and perform appropriate testing, evaluation, verification and validation before and during use."
+AI-19,Third-Party & AI Supply Chain Management,"Manage risks from external AI providers, models, datasets, services and other supply-chain dependencies."
+AI-20,"Deployment, Change & Lifecycle Management","Control release, deployment, changes, updates, retirement and other lifecycle transitions."
+AI-21,"Monitoring, Incident & Corrective Action","Monitor deployed AI, identify incidents or nonconformities, respond, report where required and take corrective action."
+AI-22,Performance Evaluation & Continual Improvement,Evaluate AI governance/control effectiveness and continually improve the AI management and risk process.
+PR-01,Privacy Governance & Accountability,"Define privacy roles, ownership, policies and oversight."
+PR-02,Legal Basis & Permitted Processing,Establish lawful grounds and permitted purposes for processing.
+PR-03,Privacy Notices & Transparency,"Provide clear information about collection, use, sharing and rights."
+PR-04,Data Inventory & Processing Records,"Inventory personal data, processing activities, recipients and systems."
+PR-05,Purpose Limitation & Data Minimization,Limit collection and use to legitimate specified purposes.
+PR-06,"Retention, Deletion & Disposal","Define retention, deletion and secure disposal practices."
+PR-07,"Access, Know & Portability Rights","Enable access, disclosure and portability requests."
+PR-08,Correction & Rectification,Allow correction of inaccurate personal information.
+PR-09,Erasure & Deletion Requests,Process deletion/erasure requests and exceptions.
+PR-10,"Opt-out, Objection & Consent","Manage opt-out, objections, withdrawal and consent choices."
+PR-11,Sensitive Data Protections,Identify and protect special/sensitive categories of personal data.
+PR-12,Privacy Risk Assessments,Assess privacy impact and manage risks to individuals.
+PR-13,Privacy by Design & Default,Embed privacy requirements in design and configuration.
+PR-14,Security & Confidentiality of PII,"Protect personal data against unauthorized access, loss and misuse."
+PR-15,Privacy Breach Response & Notification,"Detect, respond to and notify privacy incidents when required."
+PR-16,"Vendors, Processors & Contracts","Govern processors, service providers and contractual duties."
+PR-17,International & Cross-Border Transfers,Manage lawful international transfers of personal data.
+PR-18,Children & Vulnerable Individuals,Apply enhanced protections to children's personal information.
+PR-19,Automated Decisions & Profiling,Manage privacy implications of automated decisions and profiling.
+PR-20,"Monitoring, Audit & Improvement","Review privacy controls, monitor compliance and improve practices."
