@@ -1,6 +1,6 @@
 analysis,framework,domain,coverage,confidence,gap_type
 security,CIS Controls v8.1,ST-01,FULL,,No gap
-security,CIS Controls v8.1,ST-02,NONE,,Scope difference
+security,CIS Controls v8.1,ST-02,N/A,,Scope difference
 security,CIS Controls v8.1,ST-03,FULL,,No gap
 security,CIS Controls v8.1,ST-04,FULL,,No gap
 security,CIS Controls v8.1,ST-05,PARTIAL,,Specificity gap
@@ -19,8 +19,8 @@ security,CIS Controls v8.1,ST-17,FULL,,No gap
 security,CIS Controls v8.1,ST-18,FULL,,No gap
 security,CIS Controls v8.1,ST-19,PARTIAL,,Specificity gap
 security,CIS Controls v8.1,ST-20,FULL,,No gap
-security,CIS Controls v8.1,ST-21,NONE,,Scope difference
-security,CIS Controls v8.1,ST-22,NONE,,Scope difference
+security,CIS Controls v8.1,ST-21,N/A,,Scope difference
+security,CIS Controls v8.1,ST-22,N/A,,Scope difference
 security,CIS Controls v8.1,ST-23,PARTIAL,,Scope difference
 security,CIS Controls v8.1,ST-24,RELATED,,Scope difference
 security,NIST CSF 2.0,ST-01,FULL,High,No gap
@@ -77,7 +77,7 @@ security,COBIT 2019,ST-03,FULL,High,No gap
 security,COBIT 2019,ST-04,FULL,High,No gap
 security,COBIT 2019,ST-05,PARTIAL,High,Scope difference
 security,COBIT 2019,ST-06,RELATED,Medium,Specificity gap
-security,COBIT 2019,ST-07,NONE,Medium,Scope difference
+security,COBIT 2019,ST-07,N/A,Medium,Scope difference
 security,COBIT 2019,ST-08,FULL,Medium,No gap
 security,COBIT 2019,ST-09,PARTIAL,Medium,Specificity gap
 security,COBIT 2019,ST-10,FULL,Medium,No gap

@@ -18,7 +18,9 @@
 // because reflexive thematic analysis does not recommend one); Bar-Haim et
 // al. keep a consultant in the loop because control text is open to
 // interpretation.
+// No peer debriefing: no ratings were discussed with the supervisors, so the
+// only check by another coder is the AI second coder (limitation).
 // Second-coder check (@sec:trustworthiness): the second set of ratings came
 // from Claude Opus 5.5 rating from its own knowledge, not the framework
 // texts. Discuss what agreement with an AI coder can and cannot show, and the
-// PARTIAL/RELATED boundary (5 of 9 ordinal disagreements, 3 for ATT&CK).
+// PARTIAL/RELATED boundary (5 of 8 ordinal disagreements, 3 for ATT&CK).
