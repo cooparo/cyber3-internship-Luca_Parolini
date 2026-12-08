@@ -1,49 +1,49 @@
 unit,framework,domain,name,objective,rerating,gap_type,note
-CIS Controls v8.1|ST-22,CIS Controls v8.1,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",,,
-CCPA/CPRA|PR-19,CCPA/CPRA,PR-19,Automated Decisions & Profiling,Manage privacy implications of automated decisions and profiling.,,,
-NIST AI RMF 1.0|AI-15,NIST AI RMF 1.0,AI-15,"Accuracy, Validity & Reliability","Define, test and monitor accuracy, validity, reliability and performance against intended objectives.",,,
-ISO 22301|ST-24,ISO 22301,ST-24,Measurement & Continuous Improvement,Measure and improve security and resilience performance,,,
-MITRE ATT&CK|ST-07,MITRE ATT&CK,ST-07,Key & Secrets Management,"Generate, store, rotate and retire cryptographic keys and secrets securely",,,
-NIST CSF 2.0|ST-10,NIST CSF 2.0,ST-10,Network & Infrastructure Security,Protect networks and infrastructure,,,
-NIST CSF 2.0|ST-15,NIST CSF 2.0,ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience,,,
-ISO 22301|ST-15,ISO 22301,ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience,,,
-CCPA/CPRA|PR-17,CCPA/CPRA,PR-17,International & Cross-Border Transfers,Manage lawful international transfers of personal data.,,,
-ISO/IEC 42001|AI-16,ISO/IEC 42001,AI-16,"Safety, Robustness & Resilience",Manage safety risks and ensure AI systems behave robustly and resiliently under expected conditions.,,,
-ISO/IEC 27005|ST-05,ISO/IEC 27005,ST-05,Data Protection & Privacy,Protect information throughout its lifecycle,,,
-COBIT 2019|ST-22,COBIT 2019,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",,,
-ISO/IEC 27701|PR-15,ISO/IEC 27701,PR-15,Privacy Breach Response & Notification,"Detect, respond to and notify privacy incidents when required.",,,
-ISO/IEC 27005|ST-17,ISO/IEC 27005,ST-17,Third-Party & Supply Chain Risk,Manage security risk arising from suppliers and dependencies,,,
-GDPR|PR-17,GDPR,PR-17,International & Cross-Border Transfers,Manage lawful international transfers of personal data.,,,
-ISO 22301|ST-23,ISO 22301,ST-23,Service & Operations Management,Operate technology services securely and reliably,,,
-CCPA/CPRA|PR-20,CCPA/CPRA,PR-20,"Monitoring, Audit & Improvement","Review privacy controls, monitor compliance and improve practices.",,,
-SOC 2|ST-21,SOC 2,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",,,
-EU AI Act|AI-01,EU AI Act,AI-01,AI Governance & Accountability,"Establish AI governance, ownership, accountability, policies and oversight.",,,
-MITRE ATT&CK|ST-10,MITRE ATT&CK,ST-10,Network & Infrastructure Security,Protect networks and infrastructure,,,
-EU AI Act|AI-03,EU AI Act,AI-03,AI Risk Management,"Identify, assess, prioritize, treat and monitor AI risks throughout the lifecycle.",,,
-ISO/IEC 42001|AI-07,ISO/IEC 42001,AI-07,Data Governance & Data Quality,"Govern data provenance, quality, relevance, representativeness, preparation and lifecycle.",,,
-ISO 22301|ST-18,ISO 22301,ST-18,Secure Development & Application Security,Build and maintain secure applications and software,,,
-ISO/IEC 42001|AI-15,ISO/IEC 42001,AI-15,"Accuracy, Validity & Reliability","Define, test and monitor accuracy, validity, reliability and performance against intended objectives.",,,
-ISO/IEC 27701|PR-11,ISO/IEC 27701,PR-11,Sensitive Data Protections,Identify and protect special/sensitive categories of personal data.,,,
-NIST CSF 2.0|ST-09,NIST CSF 2.0,ST-09,Vulnerability & Patch Management,Identify and remediate technical vulnerabilities,,,
-CCPA/CPRA|PR-11,CCPA/CPRA,PR-11,Sensitive Data Protections,Identify and protect special/sensitive categories of personal data.,,,
-NIST AI RMF 1.0|AI-07,NIST AI RMF 1.0,AI-07,Data Governance & Data Quality,"Govern data provenance, quality, relevance, representativeness, preparation and lifecycle.",,,
-COBIT 2019|ST-08,COBIT 2019,ST-08,Secure Configuration & Change Management,Maintain secure baselines and controlled changes,,,
-ISO/IEC 27005|ST-13,ISO/IEC 27005,ST-13,Threat Management,Understand and use threat information and adversary behavior,,,
-MITRE ATT&CK|ST-09,MITRE ATT&CK,ST-09,Vulnerability & Patch Management,Identify and remediate technical vulnerabilities,,,
-CIS Controls v8.1|ST-12,CIS Controls v8.1,ST-12,"Logging, Monitoring & Detection","Record, monitor and detect security-relevant activity",,,
-GDPR|PR-02,GDPR,PR-02,Legal Basis & Permitted Processing,Establish lawful grounds and permitted purposes for processing.,,,
-NIST CSF 2.0|ST-21,NIST CSF 2.0,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",,,
-EU AI Act|AI-05,EU AI Act,AI-05,"Intended Purpose, Context & Impact","Define intended purpose, users, deployment context, foreseeable misuse and potential impacts.",,,
-ISO/IEC 42001|AI-13,ISO/IEC 42001,AI-13,Technical Documentation & Traceability,"Maintain sufficient technical documentation, records, lineage and traceability across the AI lifecycle.",,,
-MITRE ATT&CK|ST-11,MITRE ATT&CK,ST-11,Endpoint & Malware Protection,Protect endpoints and workloads from malicious activity,,,
-CIS Controls v8.1|ST-24,CIS Controls v8.1,ST-24,Measurement & Continuous Improvement,Measure and improve security and resilience performance,,,
-MITRE ATT&CK|ST-22,MITRE ATT&CK,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",,,
-ISO/IEC 42001|AI-18,ISO/IEC 42001,AI-18,"Testing, Evaluation, Verification & Validation","Plan and perform appropriate testing, evaluation, verification and validation before and during use.",,,
-MITRE ATT&CK|ST-21,MITRE ATT&CK,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",,,
-COBIT 2019|ST-07,COBIT 2019,ST-07,Key & Secrets Management,"Generate, store, rotate and retire cryptographic keys and secrets securely",,,
-CCPA/CPRA|PR-18,CCPA/CPRA,PR-18,Children & Vulnerable Individuals,Apply enhanced protections to children's personal information.,,,
-HITRUST CSF|ST-19,HITRUST CSF,ST-19,Security Testing & Assurance,Verify security controls are designed and operating effectively,,,
-HITRUST CSF|ST-21,HITRUST CSF,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",,,
-ISO 22301|ST-20,ISO 22301,ST-20,Security Awareness & Human Resources,Manage people-related security responsibilities and risks,,,
-SOC 2|ST-22,SOC 2,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",,,
-MITRE ATT&CK|ST-15,MITRE ATT&CK,ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience,,,
+CIS Controls v8.1|ST-22,CIS Controls v8.1,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",N/A,Scope difference,"Claude Opus 5.5, 2026-12-08. No compliance or audit management control; Control 8 covers audit logs only. CONTAMINATED: original visible in chapter text."
+CCPA/CPRA|PR-19,CCPA/CPRA,PR-19,Automated Decisions & Profiling,Manage privacy implications of automated decisions and profiling.,PARTIAL,Coverage gap,"Claude Opus 5.5, 2026-12-08. ADMT regulations cover significant decisions only. CONTAMINATED: gap type visible in chapter text."
+NIST AI RMF 1.0|AI-15,NIST AI RMF 1.0,AI-15,"Accuracy, Validity & Reliability","Define, test and monitor accuracy, validity, reliability and performance against intended objectives.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Valid and reliable as trustworthiness characteristic; MEASURE 2.5, MANAGE 4.1 monitoring."
+ISO 22301|ST-24,ISO 22301,ST-24,Measurement & Continuous Improvement,Measure and improve security and resilience performance,PARTIAL,Scope difference,"Claude Opus 5.5, 2026-12-08. Clauses 9 and 10 measure and improve the BCMS; security performance outside purpose."
+MITRE ATT&CK|ST-07,MITRE ATT&CK,ST-07,Key & Secrets Management,"Generate, store, rotate and retire cryptographic keys and secrets securely",RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Credential access techniques (T1552) and mitigations inform protection of secrets; no key lifecycle."
+NIST CSF 2.0|ST-10,NIST CSF 2.0,ST-10,Network & Infrastructure Security,Protect networks and infrastructure,PARTIAL,Depth gap,"Claude Opus 5.5, 2026-12-08. PR.IR-01 and DE.CM-01 state outcomes without network security practices."
+NIST CSF 2.0|ST-15,NIST CSF 2.0,ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience,FULL,No gap,"Claude Opus 5.5, 2026-12-08. PR.DS-11 backups, PR.IR-03 resilience, RC.RP recovery and backup integrity."
+ISO 22301|ST-15,ISO 22301,ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience,PARTIAL,Specificity gap,"Claude Opus 5.5, 2026-12-08. Clause 8.4 strategies, solutions and plans for recovery; no backup requirements."
+CCPA/CPRA|PR-17,CCPA/CPRA,PR-17,International & Cross-Border Transfers,Manage lawful international transfers of personal data.,N/A,Scope difference,"Claude Opus 5.5, 2026-12-08. No cross-border transfer regime in the law."
+ISO/IEC 42001|AI-16,ISO/IEC 42001,AI-16,"Safety, Robustness & Resilience",Manage safety risks and ensure AI systems behave robustly and resiliently under expected conditions.,PARTIAL,Depth gap,"Claude Opus 5.5, 2026-12-08. Impact assessment and V&V controls address it; robustness and safety only named as objectives in annexes."
+ISO/IEC 27005|ST-05,ISO/IEC 27005,ST-05,Data Protection & Privacy,Protect information throughout its lifecycle,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Information assets enter the risk assessment; no protection controls."
+COBIT 2019|ST-22,COBIT 2019,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",FULL,No gap,"Claude Opus 5.5, 2026-12-08. MEA03 compliance with external requirements, MEA02 internal control, MEA04 assurance."
+ISO/IEC 27701|PR-15,ISO/IEC 27701,PR-15,Privacy Breach Response & Notification,"Detect, respond to and notify privacy incidents when required.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Incident management extension covers PII breach response, notification and records."
+ISO/IEC 27005|ST-17,ISO/IEC 27005,ST-17,Third-Party & Supply Chain Risk,Manage security risk arising from suppliers and dependencies,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Suppliers can be risk sources in the process; no supplier risk management."
+GDPR|PR-17,GDPR,PR-17,International & Cross-Border Transfers,Manage lawful international transfers of personal data.,FULL,No gap,"Claude Opus 5.5, 2026-12-08. Chapter V, Articles 44 to 50."
+ISO 22301|ST-23,ISO 22301,ST-23,Service & Operations Management,Operate technology services securely and reliably,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Clause 8 operation of BC arrangements; not secure IT service operation."
+CCPA/CPRA|PR-20,CCPA/CPRA,PR-20,"Monitoring, Audit & Improvement","Review privacy controls, monitor compliance and improve practices.",RELATED,Coverage gap,"Claude Opus 5.5, 2026-12-08. Risk assessments, cybersecurity audits and request metrics; no general privacy programme review."
+SOC 2|ST-21,SOC 2,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",FULL,No gap,"Claude Opus 5.5, 2026-12-08. CC6.4 physical access, A1.2 environmental protections."
+EU AI Act|AI-01,EU AI Act,AI-01,AI Governance & Accountability,"Establish AI governance, ownership, accountability, policies and oversight.",PARTIAL,Coverage gap,"Claude Opus 5.5, 2026-12-08. Art. 17 QMS with accountability framework, Art. 26 deployer oversight, Art. 4 literacy; only for high-risk systems."
+MITRE ATT&CK|ST-10,MITRE ATT&CK,ST-10,Network & Infrastructure Security,Protect networks and infrastructure,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Network techniques and mitigations M1030, M1031, M1037."
+EU AI Act|AI-03,EU AI Act,AI-03,AI Risk Management,"Identify, assess, prioritize, treat and monitor AI risks throughout the lifecycle.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Art. 9 risk management system across the lifecycle."
+ISO/IEC 42001|AI-07,ISO/IEC 42001,AI-07,Data Governance & Data Quality,"Govern data provenance, quality, relevance, representativeness, preparation and lifecycle.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Annex A.7 data acquisition, quality, provenance and preparation."
+ISO 22301|ST-18,ISO 22301,ST-18,Secure Development & Application Security,Build and maintain secure applications and software,N/A,Scope difference,"Claude Opus 5.5, 2026-12-08. Software development outside BCMS purpose."
+ISO/IEC 42001|AI-15,ISO/IEC 42001,AI-15,"Accuracy, Validity & Reliability","Define, test and monitor accuracy, validity, reliability and performance against intended objectives.",PARTIAL,Specificity gap,"Claude Opus 5.5, 2026-12-08. A.6.2.4 V&V and A.6.2.6 monitoring; no accuracy or reliability requirements as such."
+ISO/IEC 27701|PR-11,ISO/IEC 27701,PR-11,Sensitive Data Protections,Identify and protect special/sensitive categories of personal data.,PARTIAL,Specificity gap,"Claude Opus 5.5, 2026-12-08. Classification and lawful basis guidance mention sensitive PII; no dedicated control."
+NIST CSF 2.0|ST-09,NIST CSF 2.0,ST-09,Vulnerability & Patch Management,Identify and remediate technical vulnerabilities,FULL,No gap,"Claude Opus 5.5, 2026-12-08. ID.RA-01, ID.RA-08, PR.PS-02, DE.CM."
+CCPA/CPRA|PR-11,CCPA/CPRA,PR-11,Sensitive Data Protections,Identify and protect special/sensitive categories of personal data.,PARTIAL,Coverage gap,"Claude Opus 5.5, 2026-12-08. Sensitive PI defined, right to limit (1798.121); no extra safeguards beyond reasonable security."
+NIST AI RMF 1.0|AI-07,NIST AI RMF 1.0,AI-07,Data Governance & Data Quality,"Govern data provenance, quality, relevance, representativeness, preparation and lifecycle.",PARTIAL,Depth gap,"Claude Opus 5.5, 2026-12-08. Data quality and provenance named in MAP and MEASURE outcomes, practices left to the Playbook."
+COBIT 2019|ST-08,COBIT 2019,ST-08,Secure Configuration & Change Management,Maintain secure baselines and controlled changes,FULL,No gap,"Claude Opus 5.5, 2026-12-08. BAI06 managed IT changes, BAI10 managed configuration."
+ISO/IEC 27005|ST-13,ISO/IEC 27005,ST-13,Threat Management,Understand and use threat information and adversary behavior,PARTIAL,Coverage gap,"Claude Opus 5.5, 2026-12-08. Threat identification and threat sources in risk assessment; no threat intelligence use."
+MITRE ATT&CK|ST-09,MITRE ATT&CK,ST-09,Vulnerability & Patch Management,Identify and remediate technical vulnerabilities,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. T1190 and mitigations M1051, M1016."
+CIS Controls v8.1|ST-12,CIS Controls v8.1,ST-12,"Logging, Monitoring & Detection","Record, monitor and detect security-relevant activity",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Control 8 audit log management, Control 13 network monitoring and defense."
+GDPR|PR-02,GDPR,PR-02,Legal Basis & Permitted Processing,Establish lawful grounds and permitted purposes for processing.,FULL,No gap,"Claude Opus 5.5, 2026-12-08. Articles 5(1)(b), 6 and 9."
+NIST CSF 2.0|ST-21,NIST CSF 2.0,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",PARTIAL,Depth gap,"Claude Opus 5.5, 2026-12-08. PR.AA-06 physical access and PR.IR-02 environmental threats as outcomes only."
+EU AI Act|AI-05,EU AI Act,AI-05,"Intended Purpose, Context & Impact","Define intended purpose, users, deployment context, foreseeable misuse and potential impacts.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Intended purpose (Art. 3, 13), foreseeable misuse (Art. 9), FRIA (Art. 27)."
+ISO/IEC 42001|AI-13,ISO/IEC 42001,AI-13,Technical Documentation & Traceability,"Maintain sufficient technical documentation, records, lineage and traceability across the AI lifecycle.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. A.6.2.7 technical documentation, A.6.2.8 event logs, A.7.5 provenance."
+MITRE ATT&CK|ST-11,MITRE ATT&CK,ST-11,Endpoint & Malware Protection,Protect endpoints and workloads from malicious activity,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Endpoint techniques and mitigations M1049, M1040, M1038."
+CIS Controls v8.1|ST-24,CIS Controls v8.1,ST-24,Measurement & Continuous Improvement,Measure and improve security and resilience performance,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Post-incident review and pen-test remediation; no programme metrics."
+MITRE ATT&CK|ST-22,MITRE ATT&CK,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",N/A,Scope difference,"Claude Opus 5.5, 2026-12-08. Compliance outside a threat knowledge base."
+ISO/IEC 42001|AI-18,ISO/IEC 42001,AI-18,"Testing, Evaluation, Verification & Validation","Plan and perform appropriate testing, evaluation, verification and validation before and during use.",FULL,No gap,"Claude Opus 5.5, 2026-12-08. A.6.2.4 verification and validation with criteria."
+MITRE ATT&CK|ST-21,MITRE ATT&CK,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",N/A,Scope difference,"Claude Opus 5.5, 2026-12-08. Only marginal techniques such as T1200; physical security outside purpose."
+COBIT 2019|ST-07,COBIT 2019,ST-07,Key & Secrets Management,"Generate, store, rotate and retire cryptographic keys and secrets securely",RELATED,Specificity gap,"Claude Opus 5.5, 2026-12-08. DSS05 encryption and access practices; no key lifecycle. CONTAMINATED: original visible in chapter text."
+CCPA/CPRA|PR-18,CCPA/CPRA,PR-18,Children & Vulnerable Individuals,Apply enhanced protections to children's personal information.,PARTIAL,Coverage gap,"Claude Opus 5.5, 2026-12-08. Opt-in for sale or sharing under 16, parental consent under 13."
+HITRUST CSF|ST-19,HITRUST CSF,ST-19,Security Testing & Assurance,Verify security controls are designed and operating effectively,FULL,No gap,"Claude Opus 5.5, 2026-12-08. Independent review, technical compliance checking, vulnerability and penetration testing."
+HITRUST CSF|ST-21,HITRUST CSF,ST-21,Physical & Environmental Security,"Protect facilities, equipment and physical assets",FULL,No gap,"Claude Opus 5.5, 2026-12-08. Physical and environmental security domain."
+ISO 22301|ST-20,ISO 22301,ST-20,Security Awareness & Human Resources,Manage people-related security responsibilities and risks,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. Clauses 7.2 and 7.3 competence and awareness for BC only."
+SOC 2|ST-22,SOC 2,ST-22,Compliance & Audit Management,"Manage obligations, evidence, findings and remediation",PARTIAL,Coverage gap,"Claude Opus 5.5, 2026-12-08. CC4 monitoring and deficiency remediation; obligations management only in points of focus."
+MITRE ATT&CK|ST-15,MITRE ATT&CK,ST-15,"Backup, Recovery & Resilience",Restore systems/data and maintain technical resilience,RELATED,Scope difference,"Claude Opus 5.5, 2026-12-08. T1490, T1485, T1486 and mitigation M1053 Data Backup."

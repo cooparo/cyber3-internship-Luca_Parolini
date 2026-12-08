@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Re-rating (intra-rater) check for the gap-analysis workbooks.
+"""Second-coder check for the gap-analysis workbooks.
+
+blind.csv holds a second, independent set of ratings for a random sample,
+made by a generative AI tool (Claude Opus 5.5) without the workbooks.
 
 ratings.csv is a transcription of the coverage, confidence and gap-type
 columns of the three Drive workbooks, read on 3 December 2026.

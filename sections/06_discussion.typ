@@ -18,3 +18,7 @@
 // because reflexive thematic analysis does not recommend one); Bar-Haim et
 // al. keep a consultant in the loop because control text is open to
 // interpretation.
+// Second-coder check (@sec:trustworthiness): the second set of ratings came
+// from Claude Opus 5.5 rating from its own knowledge, not the framework
+// texts. Discuss what agreement with an AI coder can and cannot show, and the
+// PARTIAL/RELATED boundary (5 of 9 ordinal disagreements, 3 for ATT&CK).
