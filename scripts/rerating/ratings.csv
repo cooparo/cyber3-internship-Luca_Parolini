@@ -1,0 +1,319 @@
+analysis,framework,domain,coverage,confidence,gap_type
+security,CIS Controls v8.1,ST-01,FULL,,No gap
+security,CIS Controls v8.1,ST-02,NONE,,Scope difference
+security,CIS Controls v8.1,ST-03,FULL,,No gap
+security,CIS Controls v8.1,ST-04,FULL,,No gap
+security,CIS Controls v8.1,ST-05,PARTIAL,,Specificity gap
+security,CIS Controls v8.1,ST-06,PARTIAL,,Specificity gap
+security,CIS Controls v8.1,ST-07,NONE,,Depth gap
+security,CIS Controls v8.1,ST-08,FULL,,No gap
+security,CIS Controls v8.1,ST-09,FULL,,No gap
+security,CIS Controls v8.1,ST-10,FULL,,No gap
+security,CIS Controls v8.1,ST-11,FULL,,No gap
+security,CIS Controls v8.1,ST-12,FULL,,No gap
+security,CIS Controls v8.1,ST-13,PARTIAL,,Specificity gap
+security,CIS Controls v8.1,ST-14,FULL,,No gap
+security,CIS Controls v8.1,ST-15,FULL,,No gap
+security,CIS Controls v8.1,ST-16,RELATED,,Scope difference
+security,CIS Controls v8.1,ST-17,FULL,,No gap
+security,CIS Controls v8.1,ST-18,FULL,,No gap
+security,CIS Controls v8.1,ST-19,PARTIAL,,Specificity gap
+security,CIS Controls v8.1,ST-20,FULL,,No gap
+security,CIS Controls v8.1,ST-21,NONE,,Scope difference
+security,CIS Controls v8.1,ST-22,NONE,,Scope difference
+security,CIS Controls v8.1,ST-23,PARTIAL,,Scope difference
+security,CIS Controls v8.1,ST-24,RELATED,,Scope difference
+security,NIST CSF 2.0,ST-01,FULL,High,No gap
+security,NIST CSF 2.0,ST-02,FULL,High,No gap
+security,NIST CSF 2.0,ST-03,FULL,High,No gap
+security,NIST CSF 2.0,ST-04,FULL,High,No gap
+security,NIST CSF 2.0,ST-05,PARTIAL,High,Scope difference
+security,NIST CSF 2.0,ST-06,RELATED,Medium,Specificity gap
+security,NIST CSF 2.0,ST-07,RELATED,Medium,Specificity gap
+security,NIST CSF 2.0,ST-08,PARTIAL,Medium,Specificity gap
+security,NIST CSF 2.0,ST-09,FULL,High,No gap
+security,NIST CSF 2.0,ST-10,FULL,Medium,No gap
+security,NIST CSF 2.0,ST-11,FULL,Medium,No gap
+security,NIST CSF 2.0,ST-12,FULL,High,No gap
+security,NIST CSF 2.0,ST-13,PARTIAL,Medium,Specificity gap
+security,NIST CSF 2.0,ST-14,FULL,High,No gap
+security,NIST CSF 2.0,ST-15,FULL,High,No gap
+security,NIST CSF 2.0,ST-16,PARTIAL,Medium,Scope difference
+security,NIST CSF 2.0,ST-17,FULL,High,No gap
+security,NIST CSF 2.0,ST-18,PARTIAL,High,Depth gap
+security,NIST CSF 2.0,ST-19,PARTIAL,Medium,Specificity gap
+security,NIST CSF 2.0,ST-20,FULL,High,No gap
+security,NIST CSF 2.0,ST-21,PARTIAL,Medium,Depth gap
+security,NIST CSF 2.0,ST-22,PARTIAL,Medium,Depth gap
+security,NIST CSF 2.0,ST-23,RELATED,Medium,Scope difference
+security,NIST CSF 2.0,ST-24,FULL,Medium,No gap
+security,SOC 2,ST-01,FULL,High,No gap
+security,SOC 2,ST-02,FULL,High,No gap
+security,SOC 2,ST-03,PARTIAL,Medium,Depth gap
+security,SOC 2,ST-04,FULL,High,No gap
+security,SOC 2,ST-05,FULL,High,No gap
+security,SOC 2,ST-06,PARTIAL,Medium,Specificity gap
+security,SOC 2,ST-07,PARTIAL,Medium,Depth gap
+security,SOC 2,ST-08,FULL,High,No gap
+security,SOC 2,ST-09,PARTIAL,Medium,Depth gap
+security,SOC 2,ST-10,FULL,Medium,No gap
+security,SOC 2,ST-11,FULL,High,No gap
+security,SOC 2,ST-12,FULL,High,No gap
+security,SOC 2,ST-13,RELATED,Medium,Specificity gap
+security,SOC 2,ST-14,FULL,High,No gap
+security,SOC 2,ST-15,FULL,High,No gap
+security,SOC 2,ST-16,PARTIAL,Medium,Depth gap
+security,SOC 2,ST-17,FULL,High,No gap
+security,SOC 2,ST-18,PARTIAL,Medium,Specificity gap
+security,SOC 2,ST-19,FULL,High,No gap
+security,SOC 2,ST-20,FULL,Medium,No gap
+security,SOC 2,ST-21,FULL,High,No gap
+security,SOC 2,ST-22,PARTIAL,Medium,Depth gap
+security,SOC 2,ST-23,PARTIAL,Medium,Depth gap
+security,SOC 2,ST-24,PARTIAL,Medium,Depth gap
+security,COBIT 2019,ST-01,FULL,High,No gap
+security,COBIT 2019,ST-02,FULL,High,No gap
+security,COBIT 2019,ST-03,FULL,High,No gap
+security,COBIT 2019,ST-04,FULL,High,No gap
+security,COBIT 2019,ST-05,PARTIAL,High,Scope difference
+security,COBIT 2019,ST-06,RELATED,Medium,Specificity gap
+security,COBIT 2019,ST-07,NONE,Medium,Scope difference
+security,COBIT 2019,ST-08,FULL,Medium,No gap
+security,COBIT 2019,ST-09,PARTIAL,Medium,Specificity gap
+security,COBIT 2019,ST-10,FULL,Medium,No gap
+security,COBIT 2019,ST-11,FULL,High,No gap
+security,COBIT 2019,ST-12,PARTIAL,Medium,Depth gap
+security,COBIT 2019,ST-13,RELATED,Medium,Coverage gap
+security,COBIT 2019,ST-14,PARTIAL,High,Specificity gap
+security,COBIT 2019,ST-15,FULL,High,No gap
+security,COBIT 2019,ST-16,FULL,High,No gap
+security,COBIT 2019,ST-17,FULL,High,No gap
+security,COBIT 2019,ST-18,PARTIAL,High,Specificity gap
+security,COBIT 2019,ST-19,PARTIAL,Medium,Specificity gap
+security,COBIT 2019,ST-20,PARTIAL,Medium,Specificity gap
+security,COBIT 2019,ST-21,FULL,Medium,No gap
+security,COBIT 2019,ST-22,FULL,High,No gap
+security,COBIT 2019,ST-23,FULL,High,No gap
+security,COBIT 2019,ST-24,FULL,High,No gap
+security,ISO/IEC 27005,ST-01,PARTIAL,High,Scope difference
+security,ISO/IEC 27005,ST-02,FULL,High,No gap
+security,ISO/IEC 27005,ST-03,RELATED,Medium,Scope difference
+security,ISO/IEC 27005,ST-04,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-05,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-06,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-07,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-08,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-09,RELATED,Medium,Scope difference
+security,ISO/IEC 27005,ST-10,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-11,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-12,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-13,PARTIAL,Medium,Specificity gap
+security,ISO/IEC 27005,ST-14,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-15,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-16,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-17,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-18,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-19,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-20,RELATED,Low,Scope difference
+security,ISO/IEC 27005,ST-21,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-22,RELATED,Medium,Scope difference
+security,ISO/IEC 27005,ST-23,N/A,High,Scope difference
+security,ISO/IEC 27005,ST-24,PARTIAL,Medium,Scope difference
+security,ISO 22301,ST-01,PARTIAL,High,Scope difference
+security,ISO 22301,ST-02,PARTIAL,High,Scope difference
+security,ISO 22301,ST-03,RELATED,Medium,Scope difference
+security,ISO 22301,ST-04,N/A,High,Scope difference
+security,ISO 22301,ST-05,RELATED,Medium,Scope difference
+security,ISO 22301,ST-06,N/A,High,Scope difference
+security,ISO 22301,ST-07,N/A,High,Scope difference
+security,ISO 22301,ST-08,RELATED,Medium,Scope difference
+security,ISO 22301,ST-09,N/A,High,Scope difference
+security,ISO 22301,ST-10,RELATED,Medium,Scope difference
+security,ISO 22301,ST-11,N/A,High,Scope difference
+security,ISO 22301,ST-12,RELATED,Medium,Scope difference
+security,ISO 22301,ST-13,RELATED,Low,Scope difference
+security,ISO 22301,ST-14,PARTIAL,High,Specificity gap
+security,ISO 22301,ST-15,PARTIAL,High,Specificity gap
+security,ISO 22301,ST-16,FULL,High,No gap
+security,ISO 22301,ST-17,PARTIAL,High,Scope difference
+security,ISO 22301,ST-18,N/A,High,Scope difference
+security,ISO 22301,ST-19,RELATED,Medium,Scope difference
+security,ISO 22301,ST-20,PARTIAL,High,Scope difference
+security,ISO 22301,ST-21,RELATED,Medium,Scope difference
+security,ISO 22301,ST-22,PARTIAL,High,Scope difference
+security,ISO 22301,ST-23,RELATED,Medium,Scope difference
+security,ISO 22301,ST-24,PARTIAL,High,Scope difference
+security,HITRUST CSF,ST-01,FULL,High,No gap
+security,HITRUST CSF,ST-02,FULL,High,No gap
+security,HITRUST CSF,ST-03,FULL,High,No gap
+security,HITRUST CSF,ST-04,FULL,High,No gap
+security,HITRUST CSF,ST-05,FULL,High,No gap
+security,HITRUST CSF,ST-06,FULL,Medium,No gap
+security,HITRUST CSF,ST-07,PARTIAL,Medium,Specificity gap
+security,HITRUST CSF,ST-08,FULL,Medium,No gap
+security,HITRUST CSF,ST-09,FULL,High,No gap
+security,HITRUST CSF,ST-10,FULL,High,No gap
+security,HITRUST CSF,ST-11,FULL,High,No gap
+security,HITRUST CSF,ST-12,FULL,High,No gap
+security,HITRUST CSF,ST-13,PARTIAL,Medium,Specificity gap
+security,HITRUST CSF,ST-14,FULL,High,No gap
+security,HITRUST CSF,ST-15,FULL,Medium,No gap
+security,HITRUST CSF,ST-16,FULL,Medium,No gap
+security,HITRUST CSF,ST-17,FULL,High,No gap
+security,HITRUST CSF,ST-18,PARTIAL,Medium,Depth gap
+security,HITRUST CSF,ST-19,FULL,High,No gap
+security,HITRUST CSF,ST-20,FULL,High,No gap
+security,HITRUST CSF,ST-21,FULL,High,No gap
+security,HITRUST CSF,ST-22,FULL,High,No gap
+security,HITRUST CSF,ST-23,PARTIAL,Medium,Depth gap
+security,HITRUST CSF,ST-24,PARTIAL,Medium,Specificity gap
+security,MITRE ATT&CK,ST-01,N/A,High,Scope difference
+security,MITRE ATT&CK,ST-02,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-03,RELATED,Low,Scope difference
+security,MITRE ATT&CK,ST-04,PARTIAL,Medium,Scope difference
+security,MITRE ATT&CK,ST-05,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-06,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-07,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-08,PARTIAL,Medium,Scope difference
+security,MITRE ATT&CK,ST-09,PARTIAL,Medium,Scope difference
+security,MITRE ATT&CK,ST-10,PARTIAL,Medium,Scope difference
+security,MITRE ATT&CK,ST-11,PARTIAL,High,Scope difference
+security,MITRE ATT&CK,ST-12,PARTIAL,High,Scope difference
+security,MITRE ATT&CK,ST-13,FULL,High,No gap
+security,MITRE ATT&CK,ST-14,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-15,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-16,N/A,High,Scope difference
+security,MITRE ATT&CK,ST-17,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-18,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-19,PARTIAL,Medium,Scope difference
+security,MITRE ATT&CK,ST-20,RELATED,Medium,Scope difference
+security,MITRE ATT&CK,ST-21,RELATED,Low,Scope difference
+security,MITRE ATT&CK,ST-22,N/A,High,Scope difference
+security,MITRE ATT&CK,ST-23,RELATED,Low,Scope difference
+security,MITRE ATT&CK,ST-24,RELATED,Medium,Scope difference
+ai,EU AI Act,AI-01,PARTIAL,,Scope difference
+ai,EU AI Act,AI-02,PARTIAL,,Scope difference
+ai,EU AI Act,AI-03,FULL,,No gap
+ai,EU AI Act,AI-04,PARTIAL,,Specificity gap
+ai,EU AI Act,AI-05,FULL,,No gap
+ai,EU AI Act,AI-06,PARTIAL,,Specificity gap
+ai,EU AI Act,AI-07,FULL,,No gap
+ai,EU AI Act,AI-08,RELATED,,Scope difference
+ai,EU AI Act,AI-09,PARTIAL,,Depth gap
+ai,EU AI Act,AI-10,FULL,,No gap
+ai,EU AI Act,AI-11,PARTIAL,,Depth gap
+ai,EU AI Act,AI-12,FULL,,No gap
+ai,EU AI Act,AI-13,FULL,,No gap
+ai,EU AI Act,AI-14,FULL,,No gap
+ai,EU AI Act,AI-15,FULL,,No gap
+ai,EU AI Act,AI-16,FULL,,No gap
+ai,EU AI Act,AI-17,PARTIAL,,Specificity gap
+ai,EU AI Act,AI-18,FULL,,No gap
+ai,EU AI Act,AI-19,PARTIAL,,Depth gap
+ai,EU AI Act,AI-20,PARTIAL,,Specificity gap
+ai,EU AI Act,AI-21,FULL,,No gap
+ai,EU AI Act,AI-22,PARTIAL,,Depth gap
+ai,NIST AI RMF 1.0,AI-01,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-02,PARTIAL,,Specificity gap
+ai,NIST AI RMF 1.0,AI-03,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-04,PARTIAL,,Depth gap
+ai,NIST AI RMF 1.0,AI-05,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-06,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-07,PARTIAL,,Depth gap
+ai,NIST AI RMF 1.0,AI-08,PARTIAL,,Depth gap
+ai,NIST AI RMF 1.0,AI-09,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-10,PARTIAL,,Specificity gap
+ai,NIST AI RMF 1.0,AI-11,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-12,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-13,PARTIAL,,Specificity gap
+ai,NIST AI RMF 1.0,AI-14,RELATED,,Coverage gap
+ai,NIST AI RMF 1.0,AI-15,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-16,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-17,PARTIAL,,Depth gap
+ai,NIST AI RMF 1.0,AI-18,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-19,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-20,PARTIAL,,Depth gap
+ai,NIST AI RMF 1.0,AI-21,FULL,,No gap
+ai,NIST AI RMF 1.0,AI-22,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-01,FULL,,No gap
+ai,ISO/IEC 42001,AI-02,PARTIAL,,Specificity gap
+ai,ISO/IEC 42001,AI-03,FULL,,No gap
+ai,ISO/IEC 42001,AI-04,PARTIAL,,Specificity gap
+ai,ISO/IEC 42001,AI-05,FULL,,No gap
+ai,ISO/IEC 42001,AI-06,FULL,,No gap
+ai,ISO/IEC 42001,AI-07,FULL,,No gap
+ai,ISO/IEC 42001,AI-08,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-09,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-10,FULL,,No gap
+ai,ISO/IEC 42001,AI-11,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-12,PARTIAL,,Specificity gap
+ai,ISO/IEC 42001,AI-13,FULL,,No gap
+ai,ISO/IEC 42001,AI-14,FULL,,No gap
+ai,ISO/IEC 42001,AI-15,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-16,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-17,PARTIAL,,Depth gap
+ai,ISO/IEC 42001,AI-18,FULL,,No gap
+ai,ISO/IEC 42001,AI-19,FULL,,No gap
+ai,ISO/IEC 42001,AI-20,FULL,,No gap
+ai,ISO/IEC 42001,AI-21,PARTIAL,,Specificity gap
+ai,ISO/IEC 42001,AI-22,FULL,,No gap
+privacy,CCPA/CPRA,PR-01,PARTIAL,,Depth gap
+privacy,CCPA/CPRA,PR-02,PARTIAL,,Scope difference
+privacy,CCPA/CPRA,PR-03,FULL,,No gap
+privacy,CCPA/CPRA,PR-04,RELATED,,Specificity gap
+privacy,CCPA/CPRA,PR-05,FULL,,No gap
+privacy,CCPA/CPRA,PR-06,PARTIAL,,Depth gap
+privacy,CCPA/CPRA,PR-07,FULL,,No gap
+privacy,CCPA/CPRA,PR-08,FULL,,No gap
+privacy,CCPA/CPRA,PR-09,FULL,,No gap
+privacy,CCPA/CPRA,PR-10,FULL,,No gap
+privacy,CCPA/CPRA,PR-11,FULL,,No gap
+privacy,CCPA/CPRA,PR-12,FULL,,No gap
+privacy,CCPA/CPRA,PR-13,RELATED,,Coverage gap
+privacy,CCPA/CPRA,PR-14,PARTIAL,,Depth gap
+privacy,CCPA/CPRA,PR-15,RELATED,,Scope difference
+privacy,CCPA/CPRA,PR-16,FULL,,No gap
+privacy,CCPA/CPRA,PR-17,N/A,,Scope difference
+privacy,CCPA/CPRA,PR-18,PARTIAL,,Depth gap
+privacy,CCPA/CPRA,PR-19,PARTIAL,,Coverage gap
+privacy,CCPA/CPRA,PR-20,PARTIAL,,Depth gap
+privacy,GDPR,PR-01,FULL,,No gap
+privacy,GDPR,PR-02,FULL,,No gap
+privacy,GDPR,PR-03,FULL,,No gap
+privacy,GDPR,PR-04,FULL,,No gap
+privacy,GDPR,PR-05,FULL,,No gap
+privacy,GDPR,PR-06,FULL,,No gap
+privacy,GDPR,PR-07,FULL,,No gap
+privacy,GDPR,PR-08,FULL,,No gap
+privacy,GDPR,PR-09,FULL,,No gap
+privacy,GDPR,PR-10,FULL,,No gap
+privacy,GDPR,PR-11,FULL,,No gap
+privacy,GDPR,PR-12,FULL,,No gap
+privacy,GDPR,PR-13,FULL,,No gap
+privacy,GDPR,PR-14,FULL,,No gap
+privacy,GDPR,PR-15,FULL,,No gap
+privacy,GDPR,PR-16,FULL,,No gap
+privacy,GDPR,PR-17,FULL,,No gap
+privacy,GDPR,PR-18,PARTIAL,,Depth gap
+privacy,GDPR,PR-19,FULL,,No gap
+privacy,GDPR,PR-20,PARTIAL,,Depth gap
+privacy,ISO/IEC 27701,PR-01,FULL,,No gap
+privacy,ISO/IEC 27701,PR-02,FULL,,No gap
+privacy,ISO/IEC 27701,PR-03,FULL,,No gap
+privacy,ISO/IEC 27701,PR-04,FULL,,No gap
+privacy,ISO/IEC 27701,PR-05,FULL,,No gap
+privacy,ISO/IEC 27701,PR-06,FULL,,No gap
+privacy,ISO/IEC 27701,PR-07,PARTIAL,,Specificity gap
+privacy,ISO/IEC 27701,PR-08,FULL,,No gap
+privacy,ISO/IEC 27701,PR-09,FULL,,No gap
+privacy,ISO/IEC 27701,PR-10,FULL,,No gap
+privacy,ISO/IEC 27701,PR-11,PARTIAL,,Specificity gap
+privacy,ISO/IEC 27701,PR-12,FULL,,No gap
+privacy,ISO/IEC 27701,PR-13,FULL,,No gap
+privacy,ISO/IEC 27701,PR-14,FULL,,No gap
+privacy,ISO/IEC 27701,PR-15,PARTIAL,,Specificity gap
+privacy,ISO/IEC 27701,PR-16,FULL,,No gap
+privacy,ISO/IEC 27701,PR-17,PARTIAL,,Depth gap
+privacy,ISO/IEC 27701,PR-18,RELATED,,Specificity gap
+privacy,ISO/IEC 27701,PR-19,PARTIAL,,Specificity gap
+privacy,ISO/IEC 27701,PR-20,FULL,,No gap
