@@ -57,7 +57,7 @@ The 2025 edition of ISO/IEC 27701 is the second edition, published in October 20
 
 = Mapping Tables
 
-// TODO: full mapping tables for the security, AI and privacy analyses
+The full mapping tables are kept in the three workbooks in the folder `data/gap-analysis/` of the project repository: `SecuraTrack_Gap_Analys.xlsx` for the security analysis, `SecuraTrack_AI_Framework_Gap_Analysis.xlsx` for the AI analysis and `SecuraTrack_Privacy_Framework_Gap_Analysis.xlsx` for the privacy analysis. Each workbook has one sheet per framework, with the matching elements, coverage rating, gap type, reason and notes for every domain, and a comparison matrix of all frameworks in the analysis (see @sec:material). @tab:security-matrix, @tab:ai-matrix and @tab:privacy-matrix in @chap:results show the coverage ratings from these workbooks.
 
 #cite(<ai_claude_background>, form: none)
 #cite(<ai_claude_supervisor_feedback>, form: none)

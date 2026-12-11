@@ -83,32 +83,32 @@ Read by domain, the matrix shows where the taxonomy asks for more than most fram
 == AI Analysis <sec:results-ai>
 
 #figure(
-  grid(
-    columns: (1.15fr, 1fr),
-    column-gutter: 0.6em,
-    coverage-matrix("ai", (
-      ("EU AI Act", "AI Act"),
-      ("NIST AI RMF 1.0", "AI RMF"),
-      ("ISO/IEC 42001", "42001"),
-    ), title: "AI domains", size: 6pt),
-    coverage-matrix("privacy", (
-      ("GDPR", "GDPR"),
-      ("CCPA/CPRA", "CCPA"),
-      ("ISO/IEC 27701", "27701"),
-    ), title: "Privacy domains", size: 6pt),
-  ),
-  caption: [Coverage of the 22 AI domains and the 20 privacy domains. F = FULL, P = PARTIAL, R = RELATED, – = N/A.],
-) <tab:ai-privacy-matrix>
+  block(width: 80%, coverage-matrix("ai", (
+    ("EU AI Act", "AI Act"),
+    ("NIST AI RMF 1.0", "AI RMF"),
+    ("ISO/IEC 42001", "42001"),
+  ))),
+  caption: [Coverage of the 22 AI domains. F = FULL, P = PARTIAL, R = RELATED.],
+) <tab:ai-matrix>
 
-@tab:ai-privacy-matrix shows the AI and privacy analyses. In the AI analysis, 35 of the 66 ratings are FULL (53%), 29 PARTIAL and two RELATED, and no domain is N/A. The three frameworks are close in overall coverage: the EU AI Act covers 11 domains fully, and the NIST AI RMF and ISO/IEC 42001 cover 12 each. Unlike the security frameworks, all three have AI as their subject, so no domain lies outside a framework's purpose.
+@tab:ai-matrix shows the 66 ratings of the AI analysis: 35 are FULL (53%), 29 PARTIAL and two RELATED, and no domain is N/A. The three frameworks are close in overall coverage: the EU AI Act covers 11 domains fully, and the NIST AI RMF and ISO/IEC 42001 cover 12 each. Unlike the security frameworks, all three have AI as their subject, so no domain lies outside a framework's purpose.
 
-The differences lie in which domains each framework covers. The EU AI Act and ISO/IEC 42001 complement each other. The Act fully covers what it requires of a high-risk AI system, such as human oversight, accuracy, robustness, and monitoring and corrective action (AI-12, AI-15, AI-16, AI-21), which ISO/IEC 42001 covers only partially. ISO/IEC 42001 fully covers organizational domains such as governance, roles and competence, third-party management, lifecycle management and continual improvement (AI-01, AI-06, AI-19, AI-20, AI-22), where the Act is partial. Fairness and explainability (AI-09, AI-11) are covered fully only by the NIST AI RMF, which treats them as characteristics of trustworthy AI. Six of the RMF's ten ratings below FULL are depth gaps, and its lowest rating is RELATED for logging and record keeping (AI-14): monitoring and incident tracking imply that records exist, but event logging is not required.
+The differences lie in which domains each framework covers. The EU AI Act and ISO/IEC 42001 complement each other. The Act fully covers what it requires of a high-risk AI system, such as human oversight, accuracy, robustness, and monitoring and corrective action (AI-12, AI-15, AI-16, AI-21), which ISO/IEC 42001 covers only partially. ISO/IEC 42001 fully covers organizational domains such as governance, roles and competence, third-party management, lifecycle management and continual improvement (AI-01, AI-06, AI-19, AI-20, AI-22), where the Act is partial. Fairness and explainability (AI-09, AI-11) are covered fully only by the NIST AI RMF, which names both as characteristics of trustworthy AI and has a measurement outcome for each (MEASURE 2.9 and 2.11). The AI Act and ISO/IEC 42001 address them without requiring fairness metrics or methods to explain individual outputs. Six of the RMF's ten ratings below FULL are depth gaps, and its lowest rating is RELATED for logging and record keeping (AI-14): monitoring and incident tracking imply that records exist, but event logging is not required.
 
 Four domains have no FULL rating. Legal and regulatory compliance management (AI-02) and AI system inventory and classification (AI-04) are PARTIAL in all three frameworks. The AI Act defines its own obligations and risk classes in detail, but requires neither a wider compliance register nor an internal inventory, and the two voluntary frameworks do not refer to any jurisdiction. Cybersecurity and AI security (AI-17) is also PARTIAL in all three, because each names AI-specific threats or treats security as an objective, but leaves the controls to other standards. Privacy and personal data protection (AI-08) is left to data protection law. The AI Act is rated RELATED with a scope difference there, since it states that the GDPR is unaffected.
 
 == Privacy Analysis <sec:results-privacy>
 
-In the privacy analysis, 41 of the 60 ratings are FULL (68%), the highest share of the three analyses. The GDPR covers 18 of the 20 domains fully, and its two PARTIAL ratings are for children and vulnerable individuals (PR-18) and for monitoring, audit and improvement (PR-20). ISO/IEC 27701 covers 14 domains fully. Its ratings below FULL are in domains where the GDPR sets specific obligations: data subject rights, sensitive data, breach notification, international transfers, automated decisions, and children. For breach notification, for example, the standard has controls for incident management, but no dedicated notification control and no deadline.
+#figure(
+  block(width: 80%, coverage-matrix("privacy", (
+    ("GDPR", "GDPR"),
+    ("CCPA/CPRA", "CCPA"),
+    ("ISO/IEC 27701", "27701"),
+  ))),
+  caption: [Coverage of the 20 privacy domains. F = FULL, P = PARTIAL, R = RELATED, – = N/A.],
+) <tab:privacy-matrix>
+
+@tab:privacy-matrix shows the 60 ratings of the privacy analysis: 41 are FULL (68%), the highest share of the three analyses, 14 PARTIAL, four RELATED and one N/A. The GDPR covers 18 of the 20 domains fully, and its two PARTIAL ratings are for children and vulnerable individuals (PR-18) and for monitoring, audit and improvement (PR-20). ISO/IEC 27701 covers 14 domains fully. Its six ratings below FULL are for access and portability rights, sensitive data, breach notification, international transfers, children, and automated decisions. In each, the standard has controls for the topic but leaves the specific obligations to the applicable law. For breach notification, for example, it has controls for incident management, but no dedicated notification control and no deadline.
 
 The CCPA, as amended by the CPRA, has the lowest coverage, with nine domains rated FULL. Its gaps follow from its design as a law on consumer rights. It requires neither a record of processing activities nor privacy by design, and contains only fragments of both, so data inventory (PR-04) and privacy by design (PR-13) are RELATED. Breach notification is regulated in a separate California statute, so breach response (PR-15) is RELATED with a scope difference. The CCPA places no restrictions on transfers outside California, so international transfers (PR-17) is the only N/A in the analysis. Children and vulnerable individuals (PR-18) is the weakest domain overall, with no FULL rating in any of the three frameworks.
 
