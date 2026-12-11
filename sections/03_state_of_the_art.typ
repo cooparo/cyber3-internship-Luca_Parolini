@@ -1,6 +1,6 @@
 // State of the Art chapter.
 
-#import "/setup/macros.typ": todo
+#import "/setup/macros.typ": todo-sup
 
 = State of the Art <chap:sota>
 
@@ -97,4 +97,4 @@ This project combines several features that I did not find together in the work 
 #cite(<ai_primo_attack_mapping>, form: none)
 #cite(<ai_claude_literature_handoff>, form: none)
 #cite(<ai_claude_sota_literature>, form: none)
-#todo[Replace the title of ai_claude_literature_handoff with the exact Claude in Chrome prompt.]
+#todo-sup[Replace the title of ai_claude_literature_handoff with the exact Claude in Chrome prompt.]

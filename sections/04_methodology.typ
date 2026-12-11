@@ -1,6 +1,6 @@
 // Methodology chapter.
 
-#import "/setup/macros.typ": todo
+#import "/setup/macros.typ": todo-sup
 
 = Methodology <chap:methodology>
 
@@ -26,7 +26,7 @@ Each analysis is kept in a workbook. A README sheet states the method, the cover
 
 Each framework was rated against every domain of the relevant taxonomy. For each domain, I identified the parts of the framework that address its goal, such as controls, subcategories, criteria, clauses or articles, and recorded their identifiers as matching elements. I then assigned a coverage rating and a gap type, and wrote the reason for the rating and the remaining gap. In the security analysis I also assigned a confidence level, and in the AI and privacy analyses I recorded the layer the domain acts on (people, process, technology or a combination). The workbooks have a separate column for evidence, but it was left empty, because the identifiers of the matching elements already point to the framework text that each rating rests on. A rating therefore has three parts: the matching elements, the judgment and its written justification. This lets a reader follow the link from the framework text to the rating. Assarroudi et al. name this link between raw data and categorization matrix as the main requirement when reporting a directed content analysis @assarroudi2018directed.
 
-I made every framework sheet myself with the help of a generative AI tool, Claude Opus 5.5. No sheet was produced by the tool alone, and the matching elements, ratings and justifications in the final workbooks are my own decisions, checked against the framework text. @chap:discussion discusses what this means for the validity of the results. #todo[Add one bib entry per AI session used for the framework sheets (exact prompt and date) and cite them here, as required by the ES policy.]
+I made every framework sheet myself with the help of a generative AI tool, Claude Opus 5.5. No sheet was produced by the tool alone, and the matching elements, ratings and justifications in the final workbooks are my own decisions, checked against the framework text. @chap:discussion discusses what this means for the validity of the results. #todo-sup[Add one bib entry per AI session used for the framework sheets (exact prompt and date) and cite them here, as required by the ES policy.]
 
 == Coverage Scale, Gap Types and Confidence <sec:scale>
 
@@ -85,4 +85,4 @@ The fourth is triangulation with an external source. Where an official crosswalk
 #cite(<ai_claude_methodology>, form: none)
 #cite(<ai_claude_workbook_check>, form: none)
 #cite(<ai_claude_todo_review>, form: none)
-#todo[Replace the title of ai_claude_methods_handoff with the exact Claude in Chrome prompt.]
+#todo-sup[Replace the title of ai_claude_methods_handoff with the exact Claude in Chrome prompt.]
