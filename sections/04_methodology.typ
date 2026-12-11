@@ -85,5 +85,4 @@ The fourth is triangulation with an external source. Where an official crosswalk
 #cite(<ai_claude_methodology>, form: none)
 #cite(<ai_claude_workbook_check>, form: none)
 #cite(<ai_claude_todo_review>, form: none)
-#todo[Add Hsieh and Shannon (2005) for the directed approach once the PDF has been read.]
 #todo[Replace the title of ai_claude_methods_handoff with the exact Claude in Chrome prompt.]
