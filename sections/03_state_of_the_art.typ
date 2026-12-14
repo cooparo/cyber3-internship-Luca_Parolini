@@ -88,7 +88,6 @@ A few works come close to what this project does. Bar-Haim et al. describe a sys
 This project combines several things that I did not find together anywhere else. It compares many types of framework at once: control catalogs, outcome frameworks, audit criteria, governance frameworks, threat knowledge bases and laws. It uses the domains of a compliance platform as the common structure. Every rating comes with a coverage level, a gap type and a written reason, and in the security analysis also a confidence level. And it does this for security, AI and privacy frameworks, which covers the first two research questions in @sec:problem. @chap:methodology explains how.
 
 #cite(<ai_claude_sota>, form: none)
-#cite(<ai_claude_sota_draft>, form: none)
 #cite(<ai_claude_sota_plain>, form: none)
 #cite(<ai_primo_mapping_taxonomy>, form: none)
 #cite(<ai_primo_security_comparison>, form: none)
@@ -98,6 +97,3 @@ This project combines several things that I did not find together anywhere else.
 #cite(<ai_primo_reliability>, form: none)
 #cite(<ai_primo_llm_mapping>, form: none)
 #cite(<ai_primo_attack_mapping>, form: none)
-#cite(<ai_claude_literature_handoff>, form: none)
-#cite(<ai_claude_sota_literature>, form: none)
-#todo-sup[Replace the title of ai_claude_literature_handoff with the exact Claude in Chrome prompt.]

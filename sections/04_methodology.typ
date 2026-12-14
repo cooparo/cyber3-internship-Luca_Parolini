@@ -81,8 +81,4 @@ The fourth is triangulation with an external source. Where an official crosswalk
 #cite(<ai_primo_icr_debate>, form: none)
 #cite(<ai_primo_confidence>, form: none)
 #cite(<ai_primo_hsieh_shannon>, form: none)
-#cite(<ai_claude_methods_handoff>, form: none)
-#cite(<ai_claude_methodology>, form: none)
-#cite(<ai_claude_workbook_check>, form: none)
 #cite(<ai_claude_todo_review>, form: none)
-#todo-sup[Replace the title of ai_claude_methods_handoff with the exact Claude in Chrome prompt.]
