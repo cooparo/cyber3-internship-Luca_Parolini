@@ -4,7 +4,7 @@
 //
 // Heading numbering is left inherited from main.typ (the "A.1" style
 // set before the appendix include), so this chapter continues the
-// letter sequence right after Appendix A, becoming "B".
+// letter sequence after Appendix B, becoming "C".
 
 #import "/setup/macros.typ": logbook-table
 

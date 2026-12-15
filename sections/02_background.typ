@@ -126,7 +126,7 @@ ISO/IEC 27701:2025 sets out requirements and guidance for a privacy information 
 
 == Summary <sec:background-summary>
 
-The frameworks in scope differ in type and purpose, and each has been mapped by others in some form. Existing approaches, reviewed in @chap:sota, either relate one framework to another control by control, or map many frameworks onto a common control set owned by the organization that maintains it, and most stay within one area: security, AI or privacy. None of them shows how frameworks of different types relate to the domain taxonomy of a compliance platform, which is the question SecuraTrack needs answered. That is the gap this analysis addresses.
+The frameworks in scope differ in type and purpose. Existing approaches to mapping them, reviewed in @chap:sota, either relate one framework to another control by control, or map many frameworks onto a common control set owned by the organization that maintains it, and most stay within one area: security, AI or privacy. None of them shows how frameworks of different types relate to the domain taxonomy of a compliance platform, which is the question SecuraTrack needs answered. That is the gap this analysis addresses.
 
 #cite(<ai_claude_background>, form: none)
 #cite(<ai_claude_privacy_update>, form: none)
